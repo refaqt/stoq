@@ -12,3 +12,10 @@ name = "Dalian Banyan Tree Optics Co., Ltd. (LAMOTION)"
 website = "https://www.lamotion.cn"
 cad-terms = "https://www.lamotion.cn"
 redistribute = true
+
+# The interface a role needs from this family, written from the design side.
+# Any part that provides it fits the role. See doqs/docs/roles.md.
+[[provides-interface]]
+name        = "ReadHead36x16MountInterface"
+version     = "1.0"
+description = "A read head 36 x 16.5 x 18.4 mm, fastened from the side by 2 x M3 through holes 26 mm apart, screws at least 8 mm into the head at 0.7 to 0.9 Nm, 0.8 +-0.15 mm above the scale, optical centre 12 mm from the cable-side hole (datasheet V1.44)."

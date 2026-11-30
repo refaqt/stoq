@@ -12,3 +12,10 @@ name = "Dalian Banyan Tree Optics Co., Ltd. (LAMOTION)"
 website = "https://www.lamotion.cn"
 cad-terms = "https://www.lamotion.cn"
 redistribute = true
+
+# The interface a role needs from this family, written from the design side.
+# Any part that provides it fits the role. See doqs/docs/roles.md.
+[[provides-interface]]
+name        = "EncoderScaleTapeClampedMountInterface"
+version     = "1.0"
+description = "A flat face for a steel tape scale 8 x 0.2 mm on adhesive backing 7 x 0.2 mm, held at both ends by the RUS-ET-A-B end clamps, two plates 32 x 15 x 0.5 mm (datasheet V1.44 page 10)."

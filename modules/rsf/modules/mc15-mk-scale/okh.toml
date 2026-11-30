@@ -12,3 +12,10 @@ name = "RSF Elektronik Ges.m.b.H."
 website = "https://www.rsf.at"
 cad-terms = "https://www.rsf.at/en/terms-of-use/"
 redistribute = true
+
+# The interface a role needs from this family, written from the design side.
+# Any part that provides it fits the role. See doqs/docs/roles.md.
+[[provides-interface]]
+name        = "EncoderScaleTapeAdhesiveMountInterface"
+version     = "1.0"
+description = "A flat face for a steel tape scale 8 x 0.25 mm on adhesive tape 6 x 0.2 mm, with no end clamps. The face is flat within 0.1 mm and parallel to the guideway within 0.2 mm (drawing D1158017-04)."

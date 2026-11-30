@@ -12,3 +12,10 @@ name = "THK CO., LTD."
 website = "https://www.thk.com"
 cad-terms = "https://www.cadenas.de/terms-of-use-3d-cad-models"
 redistribute = true
+
+# The interface a role needs from this family, written from the design side.
+# Any part that provides it fits the role. See doqs/docs/roles.md.
+[[provides-interface]]
+name        = "GuideRail15MountInterface"
+version     = "1.0"
+description = "The seat of a size 15 profile rail: rail 15 mm wide and 12.5 mm high, fastened from above through holes 60 mm apart, 29 mm from each end to the first hole on the 418 mm row. The Y rail takes M4 bolts: 4.5 mm holes, 7.5 mm counterbore (catalogue 515-3E, A1-113)."

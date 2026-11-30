@@ -12,3 +12,10 @@ name = "THK CO., LTD."
 website = "https://www.thk.com"
 cad-terms = "https://www.cadenas.de/terms-of-use-3d-cad-models"
 redistribute = true
+
+# The interface a role needs from this family, written from the design side.
+# Any part that provides it fits the role. See doqs/docs/roles.md.
+[[provides-interface]]
+name        = "GuideBlock15MountInterface"
+version     = "1.0"
+description = "The top of a size 15 block that is fastened from above: block 34 mm wide, 24 mm from the rail foot to the block top, 2 x M4 threads 26 mm apart across the block (catalogue 515-3E, A1-114). The block length is not part of it: 40.3 mm here with UU seals."
