@@ -1,0 +1,53 @@
+# A brand is the name on the part, not the supplier you buy from.
+# CC BY-SA for the record we compile; the parts are not ours.
+okhv = "OKH-LOSHv1.0"
+name = "THK"
+repo = "https://github.com/refaqt/stoq/tree/main/modules/thk"
+version = "0.1.0"
+license = "CC-BY-SA-4.0"
+licensor = "Refaqt"
+function = "LM Guides (profile rail linear guides) from THK."
+
+# The CAD files come from the CADENAS portal (PARTcommunity / 3Dfindit), which
+# hosts the THK catalogue. The documents come from THK itself.
+[brand]
+name = "THK CO., LTD."
+website = "https://www.thk.com"
+cad-terms = "https://www.cadenas.de/terms-of-use-3d-cad-models"
+redistribute = true
+
+# CAD, 2026-11-30. The STEP header of both files names the licence:
+# author = ('License CC BY-ND 4.0'), organization = ('CADENAS'). Clause 8 of
+# the CADENAS terms of use says: "Insofar as retrieved data is issued under a
+# Creative Commons license, the permitted scope of use of this data is
+# specified and limited solely by the respectively attached Creative Commons
+# license." CC BY-ND 4.0 allows sharing the unchanged file, with credit.
+# Section 2(a)(4) of the licence allows a change of format, so the FreeCAD
+# part (the same shape, unchanged, with mounting frames as separate objects)
+# is read as a copy and not as an adaptation. The reviewer confirms that
+# reading in the pull request.
+# Evidence in stoq-private: the CADENAS terms page, the CC BY-ND 4.0 legal
+# code and the two CADENAS download notes, printed on 2026-11-30.
+[[terms-review]]
+kind = "cad"
+decision = "public"
+basis = "terms"
+source = "https://www.cadenas.de/terms-of-use-3d-cad-models"
+evidence = "evidence/thk/2026-11-30_cadenas-terms-of-use.pdf"
+reviewer = "Niels Bosmans"
+reviewed = 2026-11-30
+
+# Documentation, 2026-11-30. The LM Guide catalogue is a download from THK
+# Online Services, which needs a login. Article 7.1 of the THK terms of use
+# says the user "shall not use, reproduce, publicly transmit, or adapt or
+# modify" catalogues and other contents "beyond the scope of the use of
+# Service". So the terms say no. The proposal is to share it under ADR-004
+# (share until the brand objects), like the HIWIN and Kollmorgen documents.
+[[terms-review]]
+kind = "documentation"
+decision = "public"
+basis = "none"
+source = "https://www.thk.com/eu/en/terms-of-use/"
+evidence = "evidence/thk/2026-11-30_thk-terms-of-use.pdf"
+reviewer = "Niels Bosmans"
+reviewed = 2026-11-30

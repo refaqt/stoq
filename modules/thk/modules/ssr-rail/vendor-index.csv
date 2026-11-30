@@ -1,0 +1,5 @@
+# The retrieval date is the timestamp CADENAS wrote into the STEP header,
+# which is the moment the file was generated for us (converted to UTC).
+# The STEP header names the licence: CC BY-ND 4.0.
+supplier,pn,relpath,bytes,sha256,source_url,terms,retrieved_utc
+thk,SSR15X-418LY,cad/original/SSR15X-418LY.step,54659,1de936b476e480ae6dd95592a3437d3e6effcace10491cb603c37dd35d9d2924,https://www.3dfindit.com,redistributable,2026-11-30T10:32:19Z
