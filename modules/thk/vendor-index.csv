@@ -1,0 +1,6 @@
+# Brand-level provenance: the LM Guide general catalogue (515-3E) covers every
+# LM Guide series, so it sits here rather than in one family. It is a download
+# from THK Online Services (login needed), linked from the THK catalogue page.
+# The retrieval date is the day it was recorded into this library.
+supplier,pn,relpath,bytes,sha256,source_url,terms,retrieved_utc
+thk,515-3E,docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,20637309,154566514e2cc787d6c2a170f5793bc9ad7fc24619472247b3ee1beb6e7ec3e8,https://tech.thk.com/en/products/pdf_download.php?file=E_01_LMGuide.pdf,redistributable,2026-11-30T00:00:00Z

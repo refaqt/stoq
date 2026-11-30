@@ -9,6 +9,7 @@ checks expect. The full specification is
 | Brand | Families | What they are |
 | --- | --- | --- |
 | [`hiwin/`](hiwin/) | `hgr-rail`, `hgl-block`, `egr-rail`, `qeh-block` | Profile rail linear guideways (HG and EG/QE series) |
+| [`thk/`](thk/) | `ssr-rail`, `ssr-xv-block` | LM Guides: SSR series profile rail and short block. Models under CC BY-ND 4.0 from CADENAS |
 | [`maxwell/`](maxwell/) | `mk2-mover`, `mk2-stator`, `wjm-forcer` | Iron core linear motors |
 | [`lamotion/`](lamotion/) | `abs-readhead`, `alz-scale`, `rus-et-clamp` | Absolute optical linear encoder: read head, steel tape scale and end clamps |
 | [`nsk/`](nsk/) | `miniature-flanged-metric` | Miniature ball bearings with a flange, metric. Our own models, drawn from the NSK table |

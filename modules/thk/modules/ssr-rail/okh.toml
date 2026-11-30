@@ -1,0 +1,14 @@
+# The family is the module. One orderable part number is a row in bom/parts.csv.
+okhv = "OKH-LOSHv1.0"
+name = "THK SSR Profile Rail"
+repo = "https://github.com/refaqt/stoq/tree/main/modules/thk/modules/ssr-rail"
+version = "0.1.0"
+license = "CC-BY-SA-4.0"
+licensor = "Refaqt"
+function = "SSR series LM rail, fastened from above, cut to the length ordered. The SSR blocks run on it."
+
+[brand]
+name = "THK CO., LTD."
+website = "https://www.thk.com"
+cad-terms = "https://www.cadenas.de/terms-of-use-3d-cad-models"
+redistribute = true

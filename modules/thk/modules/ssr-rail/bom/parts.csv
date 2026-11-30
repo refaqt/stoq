@@ -1,0 +1,10 @@
+# SSR series LM rail. Size is architectural -- an SSR15X and an SSR20X rail have
+# different bolt patterns -- so another size is another family. Length is a
+# number, so it is another row.
+#
+# THK orders rail and blocks as one set: SSR15XV1UU+418LY is one rail of
+# 418 mm with one SSR15XV block. The rail and block rows here use the names of
+# the separate CAD files (CADENAS). Mass: 1.2 kg/m (catalogue 515-3E, A1-115)
+# x 0.418 m.
+pn,description,spec,unit_mass_g,cad,datasheet,terms,revision,status,notes
+SSR15X-418LY,SSR15X LM rail 418 mm with holes for M4 bolts (Y),rail width 15 mm; rail height 12.5 mm; hole pitch 60 mm; G = g = 29 mm; holes 4.5 mm with 7.5 mm counterbore 5.3 mm deep for M4 from above,502,cad/parts/SSR15X-418LY.FCStd,../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,redistributable,A,active,Downloaded from CADENAS PARTcommunity as SSR15X-418LY(GK) RAIL(G29g29)().stp. Y = standard rail for M4 bolts (catalogue A1-113 Table 1). 418 mm is not a standard length (A1-120); 7 holes with 29 mm from each end to the first hole. The meaning of (GK) in the CADENAS file name is not in the catalogue. Same hole pattern as the HIWIN EGR15U418H rail.

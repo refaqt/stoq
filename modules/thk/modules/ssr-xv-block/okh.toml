@@ -1,0 +1,14 @@
+# The family is the module. One orderable part number is a row in bom/parts.csv.
+okhv = "OKH-LOSHv1.0"
+name = "THK SSR-XV Short Block"
+repo = "https://github.com/refaqt/stoq/tree/main/modules/thk/modules/ssr-xv-block"
+version = "0.1.0"
+license = "CC-BY-SA-4.0"
+licensor = "Refaqt"
+function = "SSR-XV radial type caged ball LM block: narrow, short, with tapped holes, fastened from above, running on an SSR rail."
+
+[brand]
+name = "THK CO., LTD."
+website = "https://www.thk.com"
+cad-terms = "https://www.cadenas.de/terms-of-use-3d-cad-models"
+redistribute = true
