@@ -30,6 +30,7 @@ the skills by name.
 | start a task | `docs/mistakes/README.md`, the index only; open a note when its rule matches your task |
 | make a larger change | `docs/architecture.md`, and `docs/decisions/README.md` (the index) |
 | change modules, parts, the BOM, CAD models or variants | `doqs/docs/using-doqs.md`; its table names the one page you need |
+| add, choose or switch a bought part that carries requirements (guide, encoder, motor) | `doqs/docs/requirements-to-cad.md` |
 | finish work before a pull request | run `./doqs.sh pre-pr` (generate, check, save the models) |
 | give a person advice or a document they act on | skill `advice`: `.agents/skills/advice/SKILL.md` |
 | a question touches Belgian or EU law or tax for Refaqt | skill `belgian-cooperative-legal-tax`: `.agents/skills/belgian-cooperative-legal-tax/SKILL.md` |
@@ -46,6 +47,7 @@ the skills by name.
 | after a bug, a failed approach, rejected output or a misunderstood convention, … | skill `mistake-log`: `.agents/skills/mistake-log/SKILL.md` |
 | Refaqt places a machine, kit or electrical product on the EU market | skill `product-compliance`: `.agents/skills/product-compliance/SKILL.md` |
 | write a pull request, a commit message, a GitHub comment or review reply, an … | skill `reporting`: `.agents/skills/reporting/SKILL.md` |
+| run, change or start a simulation | skill `simulation`: `.agents/skills/simulation/SKILL.md` |
 | work from a data sheet, catalogue, drawing, manual, standard or specification, … | skill `source-documents`: `.agents/skills/source-documents/SKILL.md` |
 | write or review a system model | skill `sysml-v2`: `.agents/skills/sysml-v2/SKILL.md` |
 | Add a part, a family or a brand to STOQ, with its CAD files, datasheets and … | skill `add-component`: `.agents-local/skills/add-component/SKILL.md` |
