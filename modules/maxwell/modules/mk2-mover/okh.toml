@@ -11,3 +11,10 @@ name = "Maxwell (Dongguan) Intelligent Equipment Co., Ltd."
 website = "https://www.maxwelldg.com"
 cad-terms = "https://www.maxwelldg.com"
 redistribute = true
+
+# The interface a role needs from this family, written from the design side.
+# Any part that provides it fits the role. See doqs/docs/roles.md.
+[[provides-interface]]
+name        = "LinearMotorMover86MountInterface"
+version     = "1.0"
+description = "The top face of an iron core mover 86 mm wide and 23.7 mm high, fastened from above into M4 threads 4 mm deep: two rows 50 mm apart, 21 mm and 15 mm from the long edges, 35 mm pitch, the first hole 28 mm from the cable end and the last 20 mm from the far end. The row has 3, 6, 9 or 12 holes (MK21 to MK24). Air gap to the magnet track 0.6 +0.35/-0.15 mm; mover, gap and track stack to 34 mm (data sheet pages 011 and 012)."
