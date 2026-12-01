@@ -15,3 +15,7 @@ redistribute = true
 
 # Interfaces this family provides. `doqs add-interface` in a machine adds
 # the matching port def; declare the family's own here.
+[[provides-interface]]
+name        = "GuideRail15MountInterface"
+version     = "1.0"
+description = "The seat of a size 15 profile rail: rail 15 mm wide and 12.5 mm high, fastened from above through holes 60 mm apart, 29 mm from each end to the first hole on the 418 mm rows. The bolt size follows the row: M3 on the R rail, M4 on the U rail (bom/parts.csv, from catalogue GW-13-1-EN)."
