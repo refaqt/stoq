@@ -11,3 +11,10 @@ name = "Maxwell (Dongguan) Intelligent Equipment Co., Ltd."
 website = "https://www.maxwelldg.com"
 cad-terms = "https://www.maxwelldg.com"
 redistribute = true
+
+# The interface a role needs from this family, written from the design side.
+# Any part that provides it fits the role. See doqs/docs/roles.md.
+[[provides-interface]]
+name        = "MagnetTrack86MountInterface"
+version     = "1.0"
+description = "A flat seat for a magnet track 86 mm wide and 9.6 mm high, fastened from above through 5.5 mm holes in two rows 74 mm apart (6 mm from each long edge), 60 mm pitch, the first hole 30.6 mm from the end of the envelope. Air gap to the mover 0.6 +0.35/-0.15 mm; mover, gap and track stack to 34 mm (data sheet pages 009, 011 and 012; hole positions checked on the STEP files MK2-120 and MK2-300)."
