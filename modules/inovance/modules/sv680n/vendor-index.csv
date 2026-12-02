@@ -2,8 +2,14 @@
 # the exact address was not kept. Received on 2026-12-02.
 #
 # The User Guide B00 (143 MB, 1571 pages) is fetch-only: it is larger than the
-# 100 MB GitHub allows for one file. It is in .gitignore. Our copy goes in
+# 100 MB GitHub allows for one file. It is in .gitignore. Our copy is in
 # stoq-private at the same path.
+#
+# So the guide is also committed in two parts, cut on 2026-12-02 at a chapter
+# boundary with pypdf, pages unchanged, bookmarks kept: part 1 is pages 1 to
+# 544 (front matter and chapters 1 to 13), part 2 is pages 545 to 1571
+# (chapters 14 to 25, from "Safety Functions" on). The parts are new files, so
+# their checksums differ from the original.
 supplier,pn,relpath,bytes,sha256,source_url,terms,retrieved_utc
 inovance,SV680N-INT-Selection-Guide-A00,docs/datasheets/inovance-sv680n-int-selection-guide-a00-en.pdf,28270976,c1c159fa964f8f6b65e150d0177a943200483816656211032ee3e0dcc08b8516,,redistributable,2026-12-02T00:00:00Z
 inovance,SV680N-INT-Hardware-Guide-B00,docs/datasheets/inovance-sv680n-int-hardware-guide-b00-en.pdf,35162468,f82a3916ee39f4b1e9d893ca9aab6500017550c143e07942e3b2a0cc33b9af39,,redistributable,2026-12-02T00:00:00Z
@@ -11,3 +17,5 @@ inovance,SV680N-INT-Function-Guide-B00,docs/datasheets/inovance-sv680n-int-funct
 inovance,SV680N-INT-User-Guide-B00,docs/datasheets/inovance-sv680n-int-user-guide-b00-en.pdf,143567208,992e3a30372d9ad867af6d36b3f0bdd7a7e9835c3193a166406468fb2da7b908,,fetch-only,2026-12-02T00:00:00Z
 inovance,SV680-Flyer-19120462-A01,docs/datasheets/inovance-sv680-flyer-19120462-a01-en.pdf,10284620,fd51a25e99f10165bb6df57e6ba0111616c920e79dc0c3bf99a83ba9a9dfa7a5,,redistributable,2026-12-02T00:00:00Z
 inovance,SV680N-Function-Guide-19011538-A00,docs/datasheets/inovance-sv680n-function-guide-19011538-a00-en.pdf,5619565,4d03a658b70b41bb98a7b4d1f8a4be09b5ce0c8062ff6c9c4c6589dec956ebe2,,redistributable,2026-12-02T00:00:00Z
+inovance,SV680N-INT-User-Guide-B00-Part-1,docs/datasheets/inovance-sv680n-int-user-guide-b00-en-part-1.pdf,62471015,e50cff409be247d94eeb3f4a824d647b727fc98ff038150ec3cb41b32056d81d,,redistributable,2026-12-02T00:00:00Z
+inovance,SV680N-INT-User-Guide-B00-Part-2,docs/datasheets/inovance-sv680n-int-user-guide-b00-en-part-2.pdf,86047746,b7dba9a789ffbd00a91d56a03c9e6d64f400ba8941557fe99467db083f1d673f,,redistributable,2026-12-02T00:00:00Z

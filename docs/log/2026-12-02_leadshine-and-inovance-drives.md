@@ -18,7 +18,8 @@ the page it came from. The table comments explain the part number codes, so anot
 be added as a row.
 
 The Inovance User Guide B00 is 143 MB. GitHub refuses files over 100 MB, so it is recorded with
-its checksum as fetch-only and is in `.gitignore`.
+its checksum as fetch-only and is in `.gitignore`. Later the same day it was committed in two
+parts, cut before chapter 14 (Safety Functions): 62 MB and 86 MB, pages unchanged.
 
 ## Decisions
 
