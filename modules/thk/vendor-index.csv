@@ -4,3 +4,7 @@
 # The retrieval date is the day it was recorded into this library.
 supplier,pn,relpath,bytes,sha256,source_url,terms,retrieved_utc
 thk,515-3E,docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,20637309,154566514e2cc787d6c2a170f5793bc9ad7fc24619472247b3ee1beb6e7ec3e8,https://tech.thk.com/en/products/pdf_download.php?file=E_01_LMGuide.pdf,redistributable,2026-11-30T00:00:00Z
+thk,515-3E A1-114,docs/datasheets/lubrication/a1-114-ssr15xv-grease-nipple.png,129649,7779787b21b5dff23dd7629f0cae50588d9468e3cbf46d93f573a7cfc2718915,https://tech.thk.com/en/products/pdf_download.php?file=E_01_LMGuide.pdf,redistributable,2026-12-02T00:00:00Z
+thk,515-3E A1-578,docs/datasheets/lubrication/a1-578-grease-nipple-with-lacs.png,187602,3fed32ccb45dcc6288d31fffc14631791c44a9b36dd8f46e4064526cb1fc119d,https://tech.thk.com/en/products/pdf_download.php?file=E_01_LMGuide.pdf,redistributable,2026-12-02T00:00:00Z
+thk,515-3E A1-635,docs/datasheets/lubrication/a1-635-lubrication-precautions.png,239329,9a60d709e8668bfec8e0331475e94cfaab3719a1cb9ae19d594b42d336e5019f,https://tech.thk.com/en/products/pdf_download.php?file=E_01_LMGuide.pdf,redistributable,2026-12-02T00:00:00Z
+thk,A24-36,docs/datasheets/lubrication/a24-036-drive-in-nipples.png,28789,78a4fea6a400e3e2ea6eaf8078e7a5809c48012e7508cb18beac03a57fcb0bfa,https://tech.thk.com/en/products/pdf/en_a24_035.pdf,redistributable,2026-12-02T00:00:00Z
