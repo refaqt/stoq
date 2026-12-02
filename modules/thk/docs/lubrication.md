@@ -4,22 +4,23 @@ This page is for whoever builds a machine with the THK block `SSR15XV1UU` on the
 It explains how to grease the block by hand from one place, through plastic tubes, without a
 grease gun on every block.
 
-The page answers nine questions. Each answer says where it comes from: a page of THK catalogue
-515-3E (committed in [`datasheets/`](datasheets/)), or a web page. Where no source gives the answer,
+Each answer says where it comes from: a page of THK catalogue 515-3E (committed in
+[`datasheets/`](datasheets/)), another catalogue, or a web page. Where no source gives the answer,
 the page says **ask THK** or **check**.
 
 ## Short answer
 
 | Question | Answer |
 | --- | --- |
-| Which grease? | A THK grease, for example **AFB-LF** or **AFA**. Use one grease only; never mix two. |
-| Can it flow through a tube? | Yes, over short lengths. THK greases are stiff (NLGI 2–3). Keep tubes short, or use a soft grease (NLGI 0/00) made for line systems, and then use only that grease. |
-| Which part goes into the block? | The block has a **PB1021B** grease nipple. THK sells **M5×0.8** nipples as replacements for it, so the port is most likely **M5×0.8**. **Check** before you order fittings. |
-| THK fittings or general ones? | THK sells no tube fitting this small. Use a general lubrication fitting: HIWIN sells M5×0.8 push-in fittings for 4 mm tube, straight and 90°. |
-| Which pump? | For a few blocks: a **grease-nipple manifold** fed with the THK MG70 gun, or a small **hand-lever pump with a progressive distributor**. |
-| How does the pump connect? | Pump → 4 mm tube → push-in fitting in the block. Each block needs its own tube. |
-| How do I know the block is full? | You cannot see it through a tube. Give a fixed amount in small shots and move the block between shots. THK gives no amount for SSR15: **ask THK**. |
-| An angled fitting into the block? | HIWIN 20-000465: push-in fitting, 90°, M5×0.8 to 4 mm tube. |
+| Which grease? | A THK grease, for example **AFB-LF** (the factory fill) or **AFA**. Use one grease only; never mix two. |
+| Can it flow through a tube? | Yes, over short lengths. THK greases are stiff (NLGI 2–3). Keep tubes short and fill them before you connect them. |
+| What is in the block now? | Grease nipple **PB1021B**. It is a **drive-in nipple**: a smooth Ø4 mm pin pressed into a Ø4 mm hole. It has **no thread**. |
+| What goes in its place? | An **M5** tube fitting. Indunorm sells one made for PB1021B blocks: **Schmieranschluss-M5-W** (90°) or **-M5-G** (straight), for 4 mm plastic tube. How the M5 thread goes into the Ø4 hole is not confirmed: **ask THK or Indunorm**. |
+| THK fittings or general ones? | THK sells none this small. Use a lubrication fitting from another brand (Indunorm, HIWIN). |
+| Which pump? | For a few blocks: a **grease-nipple manifold** fed with a grease gun, or a small **hand-lever pump with a progressive distributor**. |
+| How does the tube connect at the pump end? | With a threaded fitting that clamps the tube: a compression fitting or a push-in fitting rated for grease. Never a tube pushed over a spout. |
+| How do I know the block is full? | You cannot see it. Give a fixed amount: **0.25 g per refill** for an SSR15V block, in at least four portions, moving the block between them (Indunorm manual for THK). |
+| Why seals on both ends (UU)? | UU means **end seals**, not lubrication units. A block moves both ways, so dirt can enter at both ends. The grease from one nipple reaches the whole block. |
 
 ## 1. Which grease or oil
 
@@ -45,12 +46,16 @@ horizontal (catalogue 515-3E, page A1-635, rule 11).
 | AFC | synthetic | urea | 269 | 2 | [en_a24_011.pdf](https://tech.thk.com/en/products/pdf/en_a24_011.pdf) |
 | AFE-CA | synthetic | urea | 260 | 2–3 | [en_a24_013.pdf](https://tech.thk.com/en/products/pdf/en_a24_013.pdf) |
 
-The NLGI number is not in the sheets. It comes from the worked penetration and THK's own table
-(NLGI 2 = 265–295, NLGI 3 = 220–250, NLGI 00 = 400–430):
+The NLGI number (how stiff a grease is) is not in the sheets. It comes from the worked
+penetration and THK's own table (NLGI 2 = 265–295, NLGI 3 = 220–250, NLGI 00 = 400–430):
 [en_a24_037.pdf](https://tech.thk.com/en/products/pdf/en_a24_037.pdf).
 THK sells these greases in 70 g and 400 g bellows cartridges and 16 kg cans:
 [THK original grease](https://www.thk.com/eu/en/products/accessories_for_lubrication/thk_original_grease)
 ([photo](https://www.thk.com/eu/assets/images/products/thk_original_grease_afb-lf_grease.png)).
+
+The Indunorm manual for THK guides says the same about mixing: never mix a grease on mineral oil with
+a grease on synthetic oil. So AFB-LF (mineral) and AFA or AFC (synthetic) must not meet in one block
+([Indunorm, Einbau- und Wartungsanleitung, page 9](https://www.indunorm.eu/fileadmin/pdf/produkte/einbau_und_wartungsanleitung_de/E_W_Linearfuehrungen_Kugelkette_2017_DE.pdf), in German).
 
 **Does it flow through a tube?** A stiff grease moves through a 4 mm tube, but the pressure loss is
 high and grows with length and with cold. THK gives no tube length. Lubrication system makers
@@ -59,30 +64,37 @@ distributors ([SKF/Vogel centralised lubrication catalogue](https://www.forum.li
 
 **What to do.**
 
-- Keep the THK grease that is in the block. If you change to a soft line grease, ask THK whether it
-  mixes with the factory grease.
+- Keep the grease that is in the block: AFB-LF. If you change to a soft line grease, ask THK whether it
+  mixes with AFB-LF.
 - Keep each tube short: under 1 m is a sensible start. **Check** on the real machine that grease
   comes out at the block end of each tube before you connect it.
 
-## 2. What goes into the block
+## 2. What is in the block now
 
 The `SSR15XV` block has one grease nipple, type **PB1021B**, in the end plate (catalogue page
-A1-114). It sticks out 5.5 mm (dimension E). The block also has a pilot hole for a nipple on
-the side: Ø3 mm, at e0 = 4.5 mm and f0 = 2.7 mm. THK can fit the nipple there.
+A1-114). The block also has a pilot hole for a nipple on the side: Ø3 mm, at e0 = 4.5 mm and
+f0 = 2.7 mm. THK can fit the nipple there.
 
 ![THK catalogue 515-3E, page A1-114: SSR-XV block with grease nipple PB1021B](datasheets/lubrication/a1-114-ssr15xv-grease-nipple.png)
 
-**The thread.** THK prints no thread on the PB1021B drawing. The THK nipple sheet says the
-A-M5×0.8 and B-M5×0.8 nipples "can be used with products that use Grease Nipple Model PB1021B"
-([en_a24_035.pdf](https://tech.thk.com/en/products/pdf/en_a24_035.pdf),
-[THK grease nipple page](https://www.thk.com/eu/en/products/accessories_for_lubrication/accessories_for_lubrication/grease_nipple)).
-So the port is most likely **M5×0.8**.
-**Check** this before you order fittings: screw out the nipple and measure it with a thread gauge,
-or ask THK.
+**PB1021B has no thread.** THK's drawing shows a smooth pin of Ø4 mm, 5.5 mm long, with a head of
+Ø6 mm. It is pressed into a Ø4 mm hole in the end plate (THK sheet A24-36,
+[en_a24_035.pdf](https://tech.thk.com/en/products/pdf/en_a24_035.pdf)). Indunorm, a German THK
+distributor, calls it a "drive-in nipple 4 mm" (Eintreibnippel 4mm).
 
-**Not the same with a LaCS scraper.** With the laminated contact scraper LaCS fitted, the nipple sits on
-the LaCS and is type **PB107**, the M4×0.7 size (catalogue page A1-578). Our block `SSR15XV1UU`
-has no LaCS.
+![THK sheet A24-36: drive-in nipples PB107 (Ø3 pin) and PB1021B (Ø4 pin)](datasheets/lubrication/a24-036-drive-in-nipples.png)
+
+Two things follow:
+
+- **A normal grease gun does not fit it.** You need THK's MG70 gun with nozzle type N
+  ([THK grease gun](https://www.thk.com/eu/en/products/accessories_for_lubrication/lubrication_equipment/grease_gun_unit)),
+  or an adapter tube for a DIN grease gun with a 4 mm mouthpiece (Indunorm "Adapterrohr" with
+  "Austauschmundstück für Eintreibnippel 4mm (PB1021)", accessories catalogue page 13).
+- **A tube fitting cannot simply screw in.** See section 3.
+
+**Not the same with a LaCS scraper.** With the laminated contact scraper LaCS fitted, the nipple
+sits on the LaCS and is type **PB107**: a Ø3 mm drive-in pin (catalogue page A1-578, and the
+drawing above). Our block `SSR15XV1UU` has no LaCS.
 
 ![THK catalogue 515-3E, page A1-578: grease nipple types with LaCS](datasheets/lubrication/a1-578-grease-nipple-with-lacs.png)
 
@@ -90,37 +102,69 @@ has no LaCS.
 nipple or tube fitting must go, at order time (catalogue pages A1-14 and A1-633). When a QZ
 lubricator is fitted, THK fits no nipple (A1-114, notes).
 
-## 3. THK fittings or general fittings
+## 3. What goes into the block in place of the nipple
 
-THK's tube fittings (the LF, SF and LD series) have threads Rc1/8, M6×0.75, M6×1 and M8×1.
-None fits an M5 or M4 port
-([en_a24_034.pdf](https://tech.thk.com/en/products/pdf/en_a24_034.pdf)).
+### Indunorm Schmieranschluss-M5-W: yes, it is meant for this block
 
-So use a general lubrication fitting. Choose one that is **made for grease**. A pneumatic push-in
-fitting looks the same, but it is rated for about 10 bar of air. A grease pump can reach tens to
-hundreds of bar.
+Indunorm's accessories catalogue lists lubrication fittings for 4 mm plastic tube
+("Schmieranschluss für Kunststoffschlauch"), straight (`-G`) and angled 90° (`-W`). It says the M5
+size is "suitable for PB1021B, for example HSR15, SR15, NSR15, CSR15, HCR12, HCR15"
+([Indunorm Zubehör catalogue 2014, pages 11–12](https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf),
+in German). Our SSR15XV also uses PB1021B, so the same fitting applies.
+
+| Indunorm article | Thread | Tube | Bore | Height H | Body Ø | Spanner |
+| --- | --- | --- | --- | --- | --- | --- |
+| Schmieranschluss-M5-W (90°) | M5 | 4 mm | 2.4 mm | 13.5 mm (thread 3.5 mm) | 8.5 mm | 8 mm |
+| Schmieranschluss-M5-G (straight) | M5 | 4 mm | 2.4 mm | length 16 mm (thread 3.5 mm) | 8 mm | 8 mm |
+| Kunststoffschlauch-4x0,75 | – | 4 × 0.75 mm | – | – | – | – |
+
+**Open point: an M5 thread in a Ø4 mm hole.** The block has a smooth Ø4 mm hole, and the fitting
+has an M5 thread. There are two ways, and the catalogue does not say which one Indunorm means:
+
+1. **Thread the hole M5.** THK's own M5×0.8 nipples "can be used with products that use Grease
+   Nipple Model PB1021B as standard. Contact THK if desired"
+   ([THK grease nipple page](https://www.thk.com/eu/en/products/accessories_for_lubrication/accessories_for_lubrication/grease_nipple)).
+   The hole may need a tap. Chips must not enter the block.
+2. **Use an adapter.** Indunorm's "Adapter-PB1021-M5" has a Ø4 mm pin that goes into the hole like
+   the nipple, and an M5 female thread for the fitting. It is 18 mm long, so the fitting sits
+   further out (same catalogue, page 10).
+
+**Ask THK or Indunorm** which one to use before you order. Do not tap the end plate yourself
+without their answer.
+
+**Check the space.** Indunorm warns that on small blocks the fittings stick out above the top of
+the block. The M5-W is 13.5 mm high and 8.5 mm across. The SSR15XV is 24 mm high overall. Check in
+CAD that the fitting and the tube clear the carriage plate and the end of the stroke.
+
+**Where to buy.** Indunorm's shop was down for maintenance on 2026-12-02. Order through Indunorm
+Bewegungstechnik ([indunorm.eu](https://www.indunorm.eu/produkte/thk-linearfuehrungen)) with the
+article names above.
+
+### Other brands with M5 fittings for 4 mm tube
+
+These fit only once the hole has an M5 thread (see above):
 
 | Part | Thread → tube | Made for | Link |
 | --- | --- | --- | --- |
 | HIWIN 20-000439 push-in fitting, straight | M5×0.8 → Ø4 mm | linear guide lubrication | [hiwin.de](https://www.hiwin.de/en/Products/Linear-guideways/Linear-guideway-accessories/Lubrication-fittings/Push-in-fittings/Push-in-fitting-straight-4-M5x0%2C8/p/20-000439) |
 | HIWIN 20-000465 push-in fitting, 90° | M5×0.8 → Ø4 mm | linear guide lubrication | [hiwin.de](https://www.hiwin.de/en/Products/Linear-guideways/Linear-guideway-accessories/Lubrication-fittings/Push-in-fittings/Push-in-fitting-angled-4-M5x0,8/p/20-000465) |
-| SMC IN-289 one-touch fitting | M6 or R1/8 → Ø4 mm | grease on linear guides, 2.5 MPa | [SMC sheet](https://smccatalog.partbuilder.smcpneumatics.com/assets/pg/en-jp/files/sp003c-007e.pdf) (only if your port is M6) |
-| THK A-M5×0.8 / B-M5×0.8 nipple | M5×0.8 | spare nipple | [en_a24_035.pdf](https://tech.thk.com/en/products/pdf/en_a24_035.pdf) |
 | SKF fittings for lubrication systems | many | tube 2–10 mm, grease up to NLGI 2 | [SKF catalogue 2026](https://cdn.skfmediahub.skf.com/api/public/0901d1968005021c/pdf_preview_medium/0901d1968005021c_pdf_preview_medium.pdf) |
 
-**Check** the pressure rating of the HIWIN fittings on their data page before you use a
-high-pressure pump.
+THK's own tube fittings (LF, SF and LD series) have threads Rc1/8, M6×0.75, M6×1 and M8×1. None fits
+the SSR15 ([en_a24_034.pdf](https://tech.thk.com/en/products/pdf/en_a24_034.pdf)).
+
+**Choose a fitting made for grease.** A pneumatic push-in fitting looks the same, but it is rated
+for about 10 bar of air. A grease gun builds a far higher pressure. **Check** the pressure rating
+on the data sheet of the fitting you choose.
 
 ## 4. Which pump
 
 Two set-ups fit a machine with a few blocks.
 
-**A. A grease-nipple manifold (simplest).** A small plate on the machine frame holds one grease
-nipple per block. A tube runs from each nipple to one block. You grease each nipple with the
-THK MG70 grease gun. You choose and count the shots per block.
-[THK MG70 grease gun](https://www.thk.com/eu/en/products/accessories_for_lubrication/lubrication_equipment/grease_gun_unit)
-([photo](https://www.thk.com/eu/assets/images/products/lubrication_equipment_grease_gun_unit.png),
-[sheet](https://tech.thk.com/en/products/pdf/en_a24_033.pdf)). It takes the 70 g THK cartridges.
+**A. A grease-nipple manifold (simplest).** A small plate or block on the machine frame holds one
+grease nipple per block. A tube runs from each nipple to one block. You grease each nipple with a
+grease gun and count the shots per block. With a manifold you can use normal DIN grease nipples
+(DIN 71412) at the plate, so a normal grease gun fits there.
 
 **B. A hand-lever pump with a progressive distributor.** One pump stroke pushes grease into a
 distributor. The distributor splits it into equal, fixed amounts, one outlet per block. If one
@@ -134,61 +178,112 @@ outlet blocks, the whole distributor stops, so you notice it at the lever. Examp
 | SKF HJ 2 | hand lever, up to NLGI 3, 300 bar | [directindustry](https://www.directindustry.com/prod/skf-lincoln-automatic-lubrication-systems/product-19860-2465961.html) |
 | Lincoln HP-500W with SSV distributor | hand pump and progressive divider | [manual](https://www.manualslib.de/manual/712075/Lincoln-Industrial-Hp-500W.html?page=5) |
 
-**Recommendation.** Start with **A**. It uses THK's own grease and gun, costs little, and you
-see each block's shots. Move to **B** when the machine has more blocks or when an operator, not
-an engineer, does the greasing. Then size the distributor outlets so that each stroke gives the
-amount THK names for the SSR15.
+**Recommendation.** Start with **A**. It is cheap, and you see each block's shots. Move to **B**
+when the machine has more blocks or when an operator, not an engineer, does the greasing. One SSR15
+block needs only 0.25 g per refill (section 6). A pump stroke of 3 cm³ is about ten times that, so
+a progressive distributor must have very small outlets: **check** the smallest outlet volume with
+the maker.
 
-**Check** the outlet thread and tube size on the datasheet of the pump you choose: they differ
-between makers.
+## 5. How the tube connects, at both ends
 
-## 5. How the pump connects to the block
+A tube is never just pushed onto a pump or a gun. At **each end** a fitting is screwed into a
+threaded port, and the fitting grips the tube. Grease pressure then pushes against the fitting
+body, not against the tube.
 
 ```text
  Set-up A                                   Set-up B
- MG70 grease gun                            hand-lever pump
-      │ (nozzle on nipple)                        │ outlet thread, see pump datasheet
- manifold plate: 1 nipple per block         progressive distributor (1 outlet per block)
-      │ fitting → tube Ø4 mm                      │ fitting → tube Ø4 mm
+ grease gun (nozzle on DIN nipple)          hand-lever pump
+      │                                           │ outlet port (thread: see pump data sheet)
+ manifold: DIN nipple ─ body ─ tube fitting progressive distributor: outlet ─ tube fitting
+      │ tube 4 × 0.75 mm                          │ tube 4 × 0.75 mm
       ▼                                           ▼
- push-in fitting M5×0.8 → Ø4 (straight or 90°), screwed into the block in place of PB1021B
+ block: Indunorm Schmieranschluss-M5-W (or -M5-G) in place of the PB1021B nipple
 ```
 
-- Unscrew the PB1021B nipple. Screw in the push-in fitting by hand, then snug. THK warns: do not
-  overtighten a nipple or fitting ([en_a24_035.pdf](https://tech.thk.com/en/products/pdf/en_a24_035.pdf)).
-- Use the tube that the fitting maker names (outer diameter 4 mm). Cut it square and push it in
-  to the stop.
-- Fill each tube with grease **before** you connect it to the block. Air in the tube means the
-  first shots give no grease.
-- The tube moves with the block. Route it in a cable chain or with a loop, so that it does not
-  kink or rub.
+**Two kinds of fitting grip a tube:**
+
+- **Push-in fitting.** You push the tube in; a ring of teeth bites into it, and an O-ring seals it.
+  To release it, you press the collar. The Indunorm and HIWIN fittings above work this way.
+- **Compression fitting.** A support sleeve ("Einsteckhülse") goes inside the tube end, so the
+  plastic cannot collapse. A cone ring ("Kegelring") and a union nut ("Überwurfschraube", M8×1 on
+  Indunorm's SV4 fittings) clamp the tube. Indunorm's mounting rule: tighten the nut by hand,
+  then 2½ more turns (Indunorm Zubehör catalogue, pages 6–8). This grip is the strongest. Pumps and
+  distributors often use it.
+
+**Will the pressure push the tube out?** Not if the fitting is rated for the pressure and the tube
+is the size and material the maker names. A grease gun can build a much higher pressure than the
+fitting can hold, so:
+
+- Use fittings and tube rated for grease, and read their pressure rating.
+- One supplier of lubrication accessories warns: above 100 bar, never use plastic tube; use a
+  reinforced hose ([tankundlager.com, accessories](https://www.tankundlager.com/en/Lubrication-Systems/Accessories-for-Lubrication-Systems/?p=5)).
+  With a hand gun, pump slowly and stop when you feel resistance rise.
+- Push the tube in to the stop. Cut it square with a tube cutter, not with pliers.
+
+**Before you connect a tube to the block:** fill the tube with grease from the pump end until grease
+comes out. A tube of 4 × 0.75 mm has a bore of 2.5 mm and holds about 5 cm³ of grease per metre.
+That is about 4.4 g, or about 18 refills of an SSR15 block. An empty tube means many shots with nothing
+reaching the block.
+
+**Route the tube** with a loop or in a cable chain, because it moves with the block. It must not
+kink or rub.
 
 ## 6. How to know the block is full
 
-**What THK says** (FAQ and LM Guide manual):
+You cannot see it through a tube. So **give a known amount**, not "until it looks full".
 
-- Give one or two shots, then move the block over a stroke of about five times its own length.
-  Repeat until grease covers the whole raceway
+**Amount** (Indunorm installation and maintenance manual for THK ball-cage guides, 2017, pages 9–10,
+in German):
+
+| | SSR15V block | SSR15W block |
+| --- | --- | --- |
+| Refill per block | 0.25 g | 0.50 g |
+| First fill per block | 2–3 × refill: 0.5–0.75 g | 2–3 × refill: 1.0–1.5 g |
+
+The manual names the SSR15V, the model before the SSR15XV. The block size is the same, but **check
+with THK** that 0.25 g holds for the SSR15XV.
+
+**How** (same manual, and THK):
+
+- Give the amount in **at least four portions**.
+- After every second stroke of the grease gun, move the block further than its own length.
+- THK: give one or two shots, then move the block over a stroke of about five times its length;
+  repeat until grease covers the whole raceway
   ([THK LM Guide manual, page 20](https://www.manualslib.com/manual/2060219/Thk-Lm-Guide.html?page=20)).
-- Grease about every 100 km of travel, or every three to six months
-  ([THK FAQ 0041](https://www.thk.com/eu/en/products/faq/lm_guide/-/0041/modal.html)).
+
+**Weigh one shot.** Shoot ten shots of your gun onto a scale and divide by ten. Then you know how
+many shots make 0.25 g.
 
 **What you can see.** A thin ring of fresh grease at the seal lips and on the rail after a few
-strokes shows the block is greased. Grease that runs out of the seals in lumps means too much.
-Through a tube you cannot see the block, so **count the amount**, not the look.
+strokes shows the block has grease. Grease that comes out of the seals in lumps means too much.
 
-**What is missing.** THK gives no amount in grams or cm³ for the SSR15. **Ask THK** for the
-first fill and the refill amount per block. Write the answer into this page.
+**Interval.** THK: about every 100 km of travel, or three to six months
+([THK FAQ 0041](https://www.thk.com/eu/en/products/faq/lm_guide/-/0041/modal.html)). The 2017 Indunorm
+manual says about 1000 km under normal conditions. Follow THK until the real machine shows otherwise.
 
 ## 7. An angled fitting straight into the block
 
-**HIWIN 20-000465**, push-in fitting 90°, M5×0.8 to Ø4 mm tube
-([hiwin.de](https://www.hiwin.de/en/Products/Linear-guideways/Linear-guideway-accessories/Lubrication-fittings/Push-in-fittings/Push-in-fitting-angled-4-M5x0,8/p/20-000465)).
-It fits only if the port is M5×0.8 (see section 2). The 90° body must clear the rail and the
-end seal: **check** in CAD before you order.
+**Indunorm Schmieranschluss-M5-W**: 90°, M5, for 4 mm plastic tube, listed by Indunorm for blocks
+with nipple PB1021B (section 3). The HIWIN 20-000465 is a second choice with the same M5×0.8 thread.
 
-If the port turns out to be M4×0.7, I found no push-in fitting for M4 made for grease. Then ask
-THK to fit an M6 port or a tube fitting at the factory.
+Both need the M5 thread question answered first (section 3). The 90° body must clear the rail, the
+end seal and the carriage plate: **check** in CAD before you order.
+
+## 8. Why seals on both ends (UU)?
+
+In THK part numbers, **UU** means **"with end seal"** (catalogue page A1-561). It is not a
+lubrication unit. An end seal is a rubber lip at each end of the block that wipes the rail.
+
+- **Seals on both ends**, because the block moves in both directions. Each end leads in one
+  direction, and dirt can enter at either end. The seals also keep the grease inside the block.
+- **Grease on one end only**, because one nipple is enough. Inside the end plate, channels lead the
+  grease to all ball rows. The balls then carry the grease around their whole loop, through both end
+  plates. That is why you must move the block between shots.
+- Stronger seal options (SS, DD, ZZ, KK) add side seals, double seals and metal scrapers. They are
+  for dirty places (catalogue page A1-561).
+
+If you meant the **QZ lubricator**: this is an oil-filled felt unit that THK fits on each end of the
+block. A block with QZ gets no grease nipple (catalogue page A1-114).
 
 ## Videos
 
@@ -203,21 +298,27 @@ THK to fit an M6 port or a tube fitting at the factory.
 
 No THK video on greasing was found.
 
-## What to ask THK
+## What to ask THK or Indunorm
 
-1. Is the PB1021B port on the SSR15XV M5×0.8?
-2. How many grams (or cm³) of AFB-LF for the first fill and for each refill of one SSR15XV block?
-3. May a soft grease (NLGI 0 or 00) for line systems be added to a block filled with AFB-LF?
-4. Can THK fit the port on the side (pilot hole Ø3) or fit a tube fitting at the factory?
+1. To fit the Indunorm Schmieranschluss-M5-W on the SSR15XV: tap the Ø4 mm hole to M5, or use the
+   Adapter-PB1021-M5?
+2. Is the refill of 0.25 g per block (SSR15V, Indunorm manual 2017) right for the SSR15XV?
+3. What pressure does the Schmieranschluss-M5-W hold?
+4. May a soft grease (NLGI 0 or 00) for line systems be added to a block filled with AFB-LF?
+5. Can THK fit the port on the side (pilot hole Ø3), or fit a tube fitting at the factory?
 
 THK Europe has no Belgian office. The Benelux office is in Eindhoven
 ([THK Europe locations](https://www.thk.com/eu/en/company/domestic_base/)).
 
 ## Sources
 
-- THK LM Guide general catalogue 515-3E, pages A1-14, A1-114, A1-578, A1-633, A1-635:
+- THK LM Guide general catalogue 515-3E, pages A1-14, A1-114, A1-561, A1-578, A1-633, A1-635:
   [`datasheets/thk-lm-guide-general-catalog-515-3E.pdf`](datasheets/thk-lm-guide-general-catalog-515-3E.pdf).
-  The page images in [`datasheets/lubrication/`](datasheets/lubrication/) are cut from it.
+  The page images in [`datasheets/lubrication/`](datasheets/lubrication/) are cut from it, and from
+  THK sheet A24-36.
 - THK catalogue chapter A24 (lubrication), sheets `en_a24_005` to `en_a24_037` at
   `https://tech.thk.com/en/products/pdf/`, read on 2026-12-02.
+- Indunorm Bewegungstechnik, "Zubehör" catalogue 2014, pages 6–13, and "Einbau- und
+  Wartungsanleitung für THK-Linearführungen mit Kugelkette", 06/2017, pages 9–10. Both in German, at
+  `https://www.indunorm.eu/fileadmin/pdf/produkte/`, read on 2026-12-02. Not copied here.
 - The other web pages are linked where they are used, read on 2026-12-02.

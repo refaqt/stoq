@@ -6,6 +6,7 @@ Write entries in B2 English. Follow `.agents/rules/communication.md`.
 
 | Date | Entry |
 | ---- | ----- |
+| 2026-12-02 | [A grease nipple code was read as a thread size](2026-12-02_grease-nipple-code-read-as-thread.md) |
 | 2026-10-28 | [Fingerprints recorded the checksum of a placeholder, not of the part file](2026-10-28_fingerprint-checksum-of-placeholder.md) |
 | 2026-10-20 | [Own models built without the FreeCAD window open hidden](2026-10-20_headless-models-open-hidden.md) |
 | 2026-10-13 | [A HIWIN block was recorded under the wrong part number](2026-10-13_hiwin-block-recorded-under-wrong-part-number.md) |
@@ -21,5 +22,6 @@ Write entries in B2 English. Follow `.agents/rules/communication.md`.
 | 2026-10-13 | [A HIWIN block was recorded under the wrong part number](2026-10-13_hiwin-block-recorded-under-wrong-part-number.md) | Check the part number against the catalogue table before you record it. If the supplier's model does not match the table for that number (holes … |
 | 2026-10-20 | [Own models built without the FreeCAD window open hidden](2026-10-20_headless-models-open-hidden.md) | Until the doqs build helper writes screen settings itself, rebuild an own model inside the FreeCAD window: start `freecad.exe` with no document open … |
 | 2026-10-28 | [Fingerprints recorded the checksum of a placeholder, not of the part file](2026-10-28_fingerprint-checksum-of-placeholder.md) | Do not run `git stash`, `git checkout` or `git reset` on part files in a session where Git LFS skips downloads. If you must, run `git lfs pull … |
+| 2026-12-02 | [A grease nipple code was read as a thread size](2026-12-02_grease-nipple-code-read-as-thread.md) | Before you name the thread of a lubrication port, read the drawing of the nipple that is fitted. A nipple code is not a thread size, and a … |
 
 <!-- mistakes-index:end -->
