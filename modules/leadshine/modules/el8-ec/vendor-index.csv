@@ -1,0 +1,6 @@
+# The source address is empty: the files came from the Leadshine website and
+# the exact address was not kept. Received on 2026-12-02. The brochure also
+# covers the EL8-RS models.
+supplier,pn,relpath,bytes,sha256,source_url,terms,retrieved_utc
+leadshine,EL8-EC-User-Manual-V2.01,docs/datasheets/leadshine-el8-ec-user-manual-v2.01-en.pdf,12702394,5b461f8187d7d03a4a228db46be9727d849ea4de87be3e3d457a914dce43775d,,redistributable,2026-12-02T00:00:00Z
+leadshine,EL8-Brochure-D230423,docs/datasheets/leadshine-el8-series-brochure-d230423.pdf,2209690,1af1a1614201c86a1fc4f68900059e96c074d56ce499c6daae94141a21d818c6,,redistributable,2026-12-02T00:00:00Z
