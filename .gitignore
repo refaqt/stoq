@@ -35,3 +35,6 @@ modules/kollmorgen/modules/akd2g/docs/datasheets/kollmorgen-akd2g-s-installation
 
 # Skill links made by .agents/scripts/link_skills.sh at the start of each session.
 /.claude/skills/
+
+# Inovance SV680N-INT User Guide B00: 143 MB, over the GitHub file limit. fetch-only, our copy goes in stoq-private.
+modules/inovance/modules/sv680n/docs/datasheets/inovance-sv680n-int-user-guide-b00-en.pdf

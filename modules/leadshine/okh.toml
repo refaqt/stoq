@@ -1,0 +1,37 @@
+okhv = "OKH-LOSHv1.0"
+name = "Leadshine"
+repo = "https://github.com/refaqt/stoq/tree/main/modules/leadshine"
+version = "0.1.0"
+license = "CC-BY-SA-4.0"
+licensor = "REFAQT"
+function = "AC servo drives (EL8 series) from Leadshine."
+
+# The name on the part. The brochure names China Leadshine Technology Co.,
+# Ltd., Shenzhen, China, as the head office, with Leadshine America, Inc. as
+# the North America office. The distributor we talk to is deliberately not
+# recorded.
+[brand]
+name = "Leadshine Technology Co., Ltd."
+website = "https://www.leadshine.com"
+cad-terms = "https://www.leadshine.com"
+redistribute = false
+
+# The EL8-EC user manual V2.01 and the EL8 brochure (D230423) carry no
+# copyright or licence statement (checked 2026-12-02: no "copyright", "all
+# rights" or "reproduce" clause in either file). The website terms of
+# leadshine.com were not read. Silence is not permission, so the terms do not
+# say yes. The documents are shared under ADR-004 (share until the brand
+# objects), like the Copley and Kollmorgen manuals. Niels Bosmans approved
+# this on 2026-12-02. The evidence path is where the dated copy of the website
+# terms goes in stoq-private; it is not saved yet.
+#
+# No CAD file is recorded, so there is no cad review and redistribute stays
+# false.
+[[terms-review]]
+kind = "documentation"
+decision = "public"
+basis = "none"
+source = "https://www.leadshine.com"
+evidence = "evidence/leadshine/2026-12-02_website-terms.pdf"
+reviewer = "Niels Bosmans"
+reviewed = 2026-12-02

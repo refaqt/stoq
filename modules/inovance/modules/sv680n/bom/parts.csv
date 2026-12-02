@@ -1,0 +1,29 @@
+# SV680N-INT servo drive, EtherCAT, global version. Source: SV680N-INT
+# Selection Guide A00 (July 2026, "SG") section 4.1 (p 44-46), and Hardware
+# Guide B00 (July 2026, "HG") section 2.1.1 (p 16) and table 4-3 (p 51).
+# Page numbers are the numbers printed on the page.
+#
+# - Part number SV680N<voltage><current><type>-<spec>: N = EtherCAT; S = 200 V,
+#   T = 400 V; current code 1R6 = 1.6 A ... 027 = 27 A; I = standard type,
+#   S = functional safety type; GINT = general (global version), PINT = with
+#   24 VDC backup supply for the control circuit (HG p 16).
+# - Only the 200 V standard GINT models are rows here. The same ratings exist
+#   as S (functional safety) and PINT. The 400 V class has T1R4, T2R3, T3R5,
+#   T5R4, T8R4, T012, T017, T021 and T026 (0.4 to 7.5 kW, SG p 46). Add a row
+#   when we choose one.
+# - Sizes (HG p 51): A = S1R6, S2R8; C = S5R5, S7R6; D = S012; E = S018, S022,
+#   S027. Size A has no built-in braking resistor.
+# - Main supply 200 to 240 VAC, -10 % to +10 %, 50/60 Hz. S1R6 to S012 run on
+#   single phase without derating (SG p 44). Control supply single phase 200
+#   to 240 VAC.
+# - The older SV680N Function Guide A00 (December 2021, data code 19011538) is
+#   kept for the history; it describes the earlier SV680N with MS1 motors.
+pn,description,spec,unit_mass_g,cad,datasheet,terms,revision,status,notes
+SV680NS1R6I-GINT,SV680N servo drive 0.2 kW 200 V with EtherCAT,1 axis; EtherCAT; 0.2 kW; continuous 1.6 Arms; max 5.8 Arms; supply 1 or 3 phase 200 to 240 VAC; size A; no built-in braking resistor (external min 40 ohm); natural cooling; STO,,,docs/datasheets/inovance-sv680n-int-selection-guide-a00-en.pdf,redistributable,A,active,Mass not checked.
+SV680NS2R8I-GINT,SV680N servo drive 0.4 kW 200 V with EtherCAT,as SV680NS1R6I-GINT but 0.4 kW; continuous 2.8 Arms; max 10.1 Arms,,,docs/datasheets/inovance-sv680n-int-selection-guide-a00-en.pdf,redistributable,A,active,
+SV680NS5R5I-GINT,SV680N servo drive 0.75 kW 200 V with EtherCAT,as SV680NS1R6I-GINT but 0.75 kW; continuous 5.5 Arms; max 16.9 Arms; size C; built-in braking resistor 50 ohm 50 W (external min 40 ohm),,,docs/datasheets/inovance-sv680n-int-selection-guide-a00-en.pdf,redistributable,A,active,
+SV680NS7R6I-GINT,SV680N servo drive 1.0 kW 200 V with EtherCAT,as SV680NS1R6I-GINT but 1.0 kW; continuous 7.6 Arms; max 23.0 Arms; size C; built-in braking resistor 25 ohm 80 W (external min 20 ohm),,,docs/datasheets/inovance-sv680n-int-selection-guide-a00-en.pdf,redistributable,A,active,
+SV680NS012I-GINT,SV680N servo drive 1.5 kW 200 V with EtherCAT,as SV680NS1R6I-GINT but 1.5 kW; continuous 12.0 Arms; max 32.0 Arms; size D; built-in braking resistor 25 ohm 80 W (external min 15 ohm); air cooling,,,docs/datasheets/inovance-sv680n-int-selection-guide-a00-en.pdf,redistributable,A,active,
+SV680NS018I-GINT,SV680N servo drive 2.0 kW 200 V with EtherCAT,as SV680NS1R6I-GINT but 2.0 kW; continuous 18.0 Arms; max 45 Arms; 3 phase only; size E; built-in braking resistor 20 ohm 100 W (external min 20 ohm); air cooling,,,docs/datasheets/inovance-sv680n-int-selection-guide-a00-en.pdf,redistributable,A,active,
+SV680NS022I-GINT,SV680N servo drive 3.0 kW 200 V with EtherCAT,as SV680NS1R6I-GINT but 3.0 kW; continuous 22.0 Arms; max 55 Arms; 3 phase only; size E; built-in braking resistor 20 ohm 100 W (external min 20 ohm); air cooling,,,docs/datasheets/inovance-sv680n-int-selection-guide-a00-en.pdf,redistributable,A,active,
+SV680NS027I-GINT,SV680N servo drive 5.0 kW 200 V with EtherCAT,as SV680NS1R6I-GINT but 5.0 kW; continuous 27.0 Arms; max 67.5 Arms; 3 phase only; size E; built-in braking resistor 20 ohm 100 W (external min 20 ohm); air cooling,,,docs/datasheets/inovance-sv680n-int-selection-guide-a00-en.pdf,redistributable,A,active,
