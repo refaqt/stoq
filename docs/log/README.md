@@ -35,3 +35,4 @@ Write entries in B2 English. Follow `.agents/rules/communication.md`.
 | 2026-12-01 | [Maxwell motor interfaces, and the HIWIN class H block](2026-12-01_maxwell-interfaces-and-qeh-h-block.md) | mechanical engineering, purchasing | 0 |
 | 2026-12-02 | [A guide to greasing the THK SSR15XV block through tubes](2026-12-02_thk-ssr-lubrication-guide.md) | mechanical engineering, purchasing | 0 |
 | 2026-12-02 | [The Leadshine EL8-EC and Inovance SV680N-INT drives and their documents are in the library](2026-12-02_leadshine-and-inovance-drives.md) | electrical engineering, purchasing, legal | 0 |
+| 2026-12-03 | [Akribis answered the open questions on the Agito drives](2026-12-03_agito-drive-answers.md) | electrical engineering, purchasing | 0 |

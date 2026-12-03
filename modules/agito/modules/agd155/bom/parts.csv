@@ -12,10 +12,23 @@
 # DATA-. Akribis does not sell cables for other brands' encoders, so the cable
 # to the 15-pin D-sub of the RSF head is ours to make.
 #
-# The manual says the BiSS C clock is 1 MHz. Akribis wrote on 2026-11-20 that it
-# is 2 MHz. Ask which one is right before you rely on it.
+# BiSS C clock: the manual says 1 MHz. Akribis wrote on 2026-12-03 that the
+# drive now uses 2 MHz, to read more bits at 16 kHz, and that it cannot be set.
+# The same answer holds for the AGD156.
+#
+# Answers from Akribis on 2026-12-03:
+# - Temperature input: the PT100/PT1000 input puts 3.3 V on the sensor and reads
+#   about 1000 to 1460 ohm. Akribis cannot say whether a PTC chain (DIN 44082)
+#   works in thermostat mode: it may trip too early. PT1000 is set by shorting
+#   2 pins on a connector, and Akribis says only the AGD155 has it.
+# - EtherCAT ESI: the AGD155-EC and the AGD156-EC share one ESI (XML) file. It
+#   is on the AGD155-EC page: https://agito-akribis.com/agd155-ec/
+# - Connector kit AGD155-AF-CKS2 (also for the EC model): the signal connectors
+#   (X2 main encoder, X3 auxiliary encoder, X4 Halls, X5 system I/O, X6 control
+#   I/O) and extra connectors to wire the STO. The STO bypass plug and the
+#   power connectors come with the drive, not in the kit.
 pn,description,spec,unit_mass_g,cad,datasheet,terms,revision,status,notes
-AGD155-EC-2A06,AGD155 servo drive with EtherCAT 6 Arms continuous,1 axis; EtherCAT + Ethernet + USB; continuous 6 Arms; peak 18 Arms for 1.5 s; supply 1-phase 110 to 240 VAC (71 to 276 VAC) or 3-phase 120 VAC L-L; 1.44 kVA at 240 VAC; PWM 16 kHz; 2 encoder ports (main port AqB + sin/cos + BiSS C + EnDat 2.2; BiSS C up to 32 bits); 16 isolated inputs; 6 isolated outputs; 2 analog inputs 16 bit; 1 temperature input PT100 + PT1000 + thermostat; brake output 24 V 3 A; regeneration output; 2 safety inputs; size H 196.97 x W 65.80 x D 158.60 mm; IP20; 0 to 50 C,1290,,docs/datasheets/agito-agd155-product-manual-rev3.4.pdf,private,A,active,"Akribis (2026-11-20): position loop closed every 62.5 us; EtherCAT CSP commands may come slower and are interpolated; up to 4 filters in the velocity loop (lead-lag is one type) and 1 on the position command; current sense resolution 0.5 to 2 mA (exact value not given); peak and continuous current can both be set; not tested with the IgH EtherLab master (tested with Beckhoff, Advantech and Adlink). The manual names the STO bypass plug C-AGD301-SFT on this model: check the part number. More: ../../docs/drive-questions.md in stoq-private."
+AGD155-EC-2A06,AGD155 servo drive with EtherCAT 6 Arms continuous,1 axis; EtherCAT + Ethernet + USB; continuous 6 Arms; peak 18 Arms for 1.5 s; supply 1-phase 110 to 240 VAC (71 to 276 VAC) or 3-phase 120 VAC L-L; 1.44 kVA at 240 VAC; PWM 16 kHz; 2 encoder ports (main port AqB + sin/cos + BiSS C + EnDat 2.2; BiSS C up to 32 bits); 16 isolated inputs; 6 isolated outputs; 2 analog inputs 16 bit; 1 temperature input PT100 + PT1000 + thermostat; brake output 24 V 3 A; regeneration output; 2 safety inputs; size H 196.97 x W 65.80 x D 158.60 mm; IP20; 0 to 50 C,1290,,docs/datasheets/agito-agd155-product-manual-rev3.4.pdf,private,A,active,"Akribis (2026-11-20): position loop closed every 62.5 us; EtherCAT CSP commands may come slower and are interpolated; up to 4 filters in the velocity loop (lead-lag is one type) and 1 on the position command; current sense resolution 0.5 to 2 mA (exact value not given); peak and continuous current can both be set; not tested with the IgH EtherLab master (tested with Beckhoff, Advantech and Adlink). The STO bypass plug comes with the drive (2026-12-03), so its part number (the manual names C-AGD301-SFT) is not needed to order. More: ../../docs/drive-questions.md in stoq-private."
 AGD155-EC-2A10,AGD155 servo drive with EtherCAT 10 Arms continuous,as AGD155-EC-2A06 but continuous 10 Arms; peak 20 Arms for 1.5 s; 2.4 kVA at 240 VAC; 0 to 40 C,1290,,docs/datasheets/agito-agd155-product-manual-rev3.4.pdf,private,A,active,
 AGD155-AF-2A06,AGD155 servo drive without EtherCAT 6 Arms continuous,as AGD155-EC-2A06 but Ethernet + USB + CAN + RS232 + RS485 and no EtherCAT; 2 analog outputs 16 bit; temperature input PT100 + thermostat only,1290,,docs/datasheets/agito-agd155-product-manual-rev3.4.pdf,private,A,active,
 AGD155-AF-2A10,AGD155 servo drive without EtherCAT 10 Arms continuous,as AGD155-AF-2A06 but continuous 10 Arms; peak 20 Arms for 1.5 s; 2.4 kVA at 240 VAC; 0 to 40 C,1290,,docs/datasheets/agito-agd155-product-manual-rev3.4.pdf,private,A,active,
