@@ -1,0 +1,10 @@
+# Parameters for our own ISO 10642 M4 x 10 screw. d and l are in the
+# designation. k is the largest head height of ISO 10642 for M4; dk is the real
+# head diameter, a design value inside the ISO 10642 range, the same as in the
+# case eccentric-insert-preload of the aqtuator compact stage. Not confirmed:
+# we do not hold the standard text.
+alias,value,unit,basis,source,page,measured_by,measured_utc,description
+screw_d,4,mm,catalogue,ISO 10642:2004 (designation ISO 10642 - M4 x 10 - 12.9),designation,,,Nominal thread diameter
+screw_l,10,mm,catalogue,ISO 10642:2004 (designation ISO 10642 - M4 x 10 - 12.9),designation,,,Length from the head top to the end of the screw
+head_k,2.48,mm,catalogue,ISO 10642:2004 Table 1 (via a secondary source; not confirmed),table,,,Largest head height
+head_dk,8.2,mm,estimated,Design value inside the ISO 10642 range for M4 (real dk) as in aqtuator case eccentric-insert-preload; not confirmed,table,,,Real head diameter at the top

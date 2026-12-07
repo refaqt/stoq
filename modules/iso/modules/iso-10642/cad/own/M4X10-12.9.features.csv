@@ -1,0 +1,6 @@
+# Every feature of an ISO 10642 screw.
+feature,kind,outside_envelope,source,page,status,reason
+shank (d x (l - k)),sized,no,ISO 10642:2004 (designation),designation,modelled,
+90 degree head cone (d to dk),sized,no,ISO 10642:2004 Table 1,table,modelled,"The cone runs from d at the head bottom (k under the head top) on the theoretical 90 degree line and stops at the real head diameter dk. A short cylinder of dk reaches the head top."
+thread,sized,no,ISO 261 / ISO 724,table,left-out,"Modelled as a plain shank at the nominal diameter: on the large side."
+hexagon socket (s 2.5),sized,no,ISO 10642:2004 Table 1,table,left-out,"Inside the head; it only makes the part smaller."

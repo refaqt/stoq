@@ -1,0 +1,159 @@
+{
+  "document": "M4X10_12_9",
+  "errors": [],
+  "objects": {
+    "Body": {
+      "area": 226.578,
+      "bbox": [
+        -4.1,
+        -4.1,
+        -10.0,
+        4.1,
+        4.1,
+        0.0
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        -3.75597
+      ],
+      "counts": {
+        "edges": 7,
+        "faces": 5,
+        "shells": 1,
+        "solids": 1,
+        "verts": 4
+      },
+      "label": "Screw",
+      "type": "PartDesign::Body",
+      "valid": true,
+      "volume": 178.363
+    },
+    "HeadCone": {
+      "area": 221.564,
+      "bbox": [
+        -4.1,
+        -4.1,
+        -10.0,
+        4.1,
+        4.1,
+        0.0
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        -4.09038
+      ],
+      "counts": {
+        "edges": 8,
+        "faces": 6,
+        "shells": 1,
+        "solids": 1,
+        "verts": 5
+      },
+      "label": "HeadCone",
+      "type": "PartDesign::AdditiveCone",
+      "valid": true,
+      "volume": 163.071
+    },
+    "HeadRim": {
+      "area": 226.578,
+      "bbox": [
+        -4.1,
+        -4.1,
+        -10.0,
+        4.1,
+        4.1,
+        0.0
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        -3.75597
+      ],
+      "counts": {
+        "edges": 7,
+        "faces": 5,
+        "shells": 1,
+        "solids": 1,
+        "verts": 4
+      },
+      "label": "HeadRim",
+      "type": "PartDesign::AdditiveCylinder",
+      "valid": true,
+      "volume": 178.363
+    },
+    "Part": {
+      "area": 226.578,
+      "bbox": [
+        -4.1,
+        -4.1,
+        -10.0,
+        4.1,
+        4.1,
+        0.0
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        -3.75597
+      ],
+      "counts": {
+        "edges": 7,
+        "faces": 5,
+        "shells": 1,
+        "solids": 1,
+        "verts": 4
+      },
+      "label": "M4X10_12_9",
+      "type": "App::Part",
+      "valid": true,
+      "volume": 178.363
+    },
+    "Shank": {
+      "area": 150.796,
+      "bbox": [
+        -2.0,
+        -2.0,
+        -10.0,
+        2.0,
+        2.0,
+        0.0
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        -5.0
+      ],
+      "counts": {
+        "edges": 3,
+        "faces": 3,
+        "shells": 1,
+        "solids": 1,
+        "verts": 2
+      },
+      "label": "Shank",
+      "type": "PartDesign::AdditiveCylinder",
+      "valid": true,
+      "volume": 125.664
+    }
+  },
+  "parametric": {
+    "audited": 3,
+    "objects": {}
+  },
+  "params": {
+    "head_dk": 8.2,
+    "head_k": 2.48,
+    "screw_d": 4.0,
+    "screw_l": 10.0
+  },
+  "saved": false,
+  "schema": 1,
+  "sources": {}
+}
