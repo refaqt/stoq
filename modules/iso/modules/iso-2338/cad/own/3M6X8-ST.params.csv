@@ -1,0 +1,5 @@
+# Parameters for our own ISO 2338 pin, 3 mm (m6) x 8 mm, unhardened steel
+# (DIN 7 3 m6 x 8). The two sizes are the ones in the designation of the part.
+alias,value,unit,basis,source,page,measured_by,measured_utc,description
+pin_d,3,mm,catalogue,ISO 2338:1997 (designation ISO 2338 - 3 m6 x 8 - St),designation,,,Nominal diameter d (tolerance m6)
+pin_l,8,mm,catalogue,ISO 2338:1997 (designation ISO 2338 - 3 m6 x 8 - St),designation,,,Length l

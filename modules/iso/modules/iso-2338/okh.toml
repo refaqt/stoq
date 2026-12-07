@@ -1,0 +1,17 @@
+# The family is the module. One orderable part number is a row in bom/parts.csv.
+okhv = "OKH-LOSHv1.0"
+name = "ISO 2338 Parallel Pins, Unhardened"
+repo = "https://github.com/refaqt/stoq/tree/main/modules/iso/modules/iso-2338"
+version = "0.1.0"
+license = "CC-BY-SA-4.0"
+licensor = "REFAQT"
+function = "Parallel pins (dowel pins) of unhardened steel or austenitic stainless steel, ISO 2338 (replaces DIN 7)."
+
+[brand]
+name = "ISO (International Organization for Standardization)"
+website = "https://www.iso.org"
+cad-terms = "https://www.iso.org/terms-conditions-licence-agreement.html"
+redistribute = false
+
+# Interfaces this family provides. `doqs add-interface` in a machine adds
+# the matching port def; declare the family's own here.

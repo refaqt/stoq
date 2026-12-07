@@ -1,0 +1,103 @@
+{
+  "document": "_3M6X8_ST",
+  "errors": [],
+  "objects": {
+    "Body": {
+      "area": 89.5354,
+      "bbox": [
+        -1.5,
+        -1.5,
+        -4.0,
+        1.5,
+        1.5,
+        4.0
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": {
+        "edges": 3,
+        "faces": 3,
+        "shells": 1,
+        "solids": 1,
+        "verts": 2
+      },
+      "label": "Pin",
+      "type": "PartDesign::Body",
+      "valid": true,
+      "volume": 56.5487
+    },
+    "Part": {
+      "area": 89.5354,
+      "bbox": [
+        -1.5,
+        -1.5,
+        -4.0,
+        1.5,
+        1.5,
+        4.0
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": {
+        "edges": 3,
+        "faces": 3,
+        "shells": 1,
+        "solids": 1,
+        "verts": 2
+      },
+      "label": "_3M6X8_ST",
+      "type": "App::Part",
+      "valid": true,
+      "volume": 56.5487
+    },
+    "Shank": {
+      "area": 89.5354,
+      "bbox": [
+        -1.5,
+        -1.5,
+        -4.0,
+        1.5,
+        1.5,
+        4.0
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "counts": {
+        "edges": 3,
+        "faces": 3,
+        "shells": 1,
+        "solids": 1,
+        "verts": 2
+      },
+      "label": "Shank",
+      "type": "PartDesign::AdditiveCylinder",
+      "valid": true,
+      "volume": 56.5487
+    }
+  },
+  "parametric": {
+    "audited": 2,
+    "objects": {}
+  },
+  "params": {
+    "pin_d": 3.0,
+    "pin_l": 8.0
+  },
+  "saved": true,
+  "schema": 1,
+  "sources": {
+    "3M6X8-ST.FCStd": "cb15e018e61033c5bbe07098d1bcfd1eebc12cb3c52c3c98dccacd04ccbbb3a6"
+  }
+}

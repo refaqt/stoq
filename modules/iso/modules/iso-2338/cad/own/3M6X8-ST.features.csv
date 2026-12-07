@@ -1,0 +1,4 @@
+# Every feature of an ISO 2338 pin.
+feature,kind,outside_envelope,source,page,status,reason
+cylinder (d x l),sized,no,ISO 2338:1997 (designation ISO 2338 - 3 m6 x 8 - St),designation,modelled,
+chamfer or rounded ends,drawn-unsized,no,ISO 2338:1997,figure,left-out,"Its size is in the standard text, which we do not hold. It only makes the part smaller, so leaving it out keeps the model on the large side."
