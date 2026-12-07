@@ -1,0 +1,38 @@
+okhv = "OKH-LOSHv1.0"
+name = "Inovance"
+repo = "https://github.com/refaqt/stoq/tree/main/modules/inovance"
+version = "0.1.0"
+license = "CC-BY-SA-4.0"
+licensor = "REFAQT"
+function = "AC servo drives (SV680 series) from Inovance."
+
+# The name on the part. The guides name Shenzhen Inovance Technology Co., Ltd.
+# as the owner; the nameplate code 4 is Suzhou Inovance as the factory
+# (Hardware Guide B00, p 16-17). The distributor we talk to is deliberately not
+# recorded.
+[brand]
+name = "Shenzhen Inovance Technology Co., Ltd."
+website = "https://www.inovance.com"
+cad-terms = "https://www.inovance.com"
+redistribute = false
+
+# Each SV680N-INT guide says, on its "Legal Information" page: "No individual
+# or entity may excerpt, reproduce, modify, translate, or distribute any
+# content herein without written consent from Inovance." (Selection Guide A00,
+# 2026, and the Function, Hardware and User Guides B00). The flyer says
+# "Copyright Shenzhen Inovance Technology Co., Ltd." So the terms say no. The
+# documents are shared under ADR-004 (share until the brand objects), like the
+# Copley and Kollmorgen manuals. Niels Bosmans approved this on 2026-12-02.
+# The evidence is a dated copy of that legal page in stoq-private; it is not
+# saved yet.
+#
+# No CAD file is recorded, so there is no cad review and redistribute stays
+# false.
+[[terms-review]]
+kind = "documentation"
+decision = "public"
+basis = "none"
+source = "https://www.inovance.com"
+evidence = "evidence/inovance/2026-12-02_sv680n-int-selection-guide-legal-information.pdf"
+reviewer = "Niels Bosmans"
+reviewed = 2026-12-02

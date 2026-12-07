@@ -1,0 +1,14 @@
+# The family is the module. One orderable part number is a row in bom/parts.csv.
+okhv = "OKH-LOSHv1.0"
+name = "Inovance SV680N-INT Servo Drive"
+repo = "https://github.com/refaqt/stoq/tree/main/modules/inovance/modules/sv680n"
+version = "0.1.0"
+license = "CC-BY-SA-4.0"
+licensor = "REFAQT"
+function = "Single-axis AC servo drive, global version, 200 V and 400 V classes, with EtherCAT, Safe Torque Off and an optional functional safety type."
+
+[brand]
+name = "Shenzhen Inovance Technology Co., Ltd."
+website = "https://www.inovance.com"
+cad-terms = "https://www.inovance.com"
+redistribute = false

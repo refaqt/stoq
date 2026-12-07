@@ -15,3 +15,7 @@ redistribute = true
 
 # Interfaces this family provides. `doqs add-interface` in a machine adds
 # the matching port def; declare the family's own here.
+[[provides-interface]]
+name        = "GuideBlock15MountInterface"
+version     = "1.0"
+description = "The top of a size 15 block that is fastened from above: block 34 mm wide, 24 mm from the rail foot to the block top, 2 x M4 threads 26 mm apart across the block (catalogue GW-13-1-EN). The block length is not part of it: 56.0 mm here with the E2 unit."

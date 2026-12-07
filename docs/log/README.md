@@ -31,3 +31,8 @@ Write entries in B2 English. Follow `.agents/rules/communication.md`.
 | 2026-11-23 | [The Copley Xenus Plus documents and the XEL drive are in the library](2026-11-23_copley-xenus-plus-documents.md) | electrical engineering, purchasing, legal | 0 |
 | 2026-11-24 | [The RSF MC 15 MK scale with a 230 mm measuring length is in the library](2026-11-24_rsf-mc15-mk-ml230.md) | mechanical engineering, purchasing | 0 |
 | 2026-11-25 | [The Kollmorgen AKD and AKD2G drives and their documents are in the library](2026-11-25_kollmorgen-akd-and-akd2g-documents.md) | electrical engineering, purchasing, legal | 0 |
+| 2026-11-30 | [A THK SSR15X rail and SSR15XV block, with assembly frames](2026-11-30_thk-ssr-rail-and-block.md) | mechanical engineering, purchasing, legal | 0 |
+| 2026-12-01 | [Maxwell motor interfaces, and the HIWIN class H block](2026-12-01_maxwell-interfaces-and-qeh-h-block.md) | mechanical engineering, purchasing | 0 |
+| 2026-12-02 | [A guide to greasing the THK SSR15XV block through tubes](2026-12-02_thk-ssr-lubrication-guide.md) | mechanical engineering, purchasing | 0 |
+| 2026-12-02 | [The Leadshine EL8-EC and Inovance SV680N-INT drives and their documents are in the library](2026-12-02_leadshine-and-inovance-drives.md) | electrical engineering, purchasing, legal | 0 |
+| 2026-12-03 | [Akribis answered the open questions on the Agito drives](2026-12-03_agito-drive-answers.md) | electrical engineering, purchasing | 0 |

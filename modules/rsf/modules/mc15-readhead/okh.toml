@@ -12,3 +12,10 @@ name = "RSF Elektronik Ges.m.b.H."
 website = "https://www.rsf.at"
 cad-terms = "https://www.rsf.at/en/terms-of-use/"
 redistribute = true
+
+# The interface a role needs from this family, written from the design side.
+# Any part that provides it fits the role. See doqs/docs/roles.md.
+[[provides-interface]]
+name        = "ReadHead36x13MountInterface"
+version     = "1.0"
+description = "A read head 36 x 13.5 x 14.8 mm, fastened from the side by 2 x M3 through holes 26 mm apart, at most 1.2 Nm, with 0.55 +-0.25 mm air gap to the scale (drawing D1158017-04, mounting instructions page 9)."

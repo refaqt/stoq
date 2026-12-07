@@ -24,6 +24,8 @@ block off the rail matter at assembly.
 
 - No part row for the class H block QEH15SAZAH+E2. A row needs the HIWIN CAD file from the product
   configurator. Download it before the first order.
+  (Updated on 2026-12-01: the row exists now, without a CAD file. See
+  [2026-12-01_maxwell-interfaces-and-qeh-h-block.md](2026-12-01_maxwell-interfaces-and-qeh-h-block.md).)
 - No HIWIN drive. The library has the E1 manual but no drive family. The E1 is still a candidate
   in the aqtuator drive list. HIWIN's new answers on the drive are in the aqtuator log
   `docs/log/2026-11-20_hiwin-loop-bandwidth-answers.md`. (Corrected on 2026-11-20: an earlier

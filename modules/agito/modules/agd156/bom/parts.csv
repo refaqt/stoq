@@ -10,7 +10,17 @@
 # temperature input is X6, pins 8 and 9 (page 20). The STO bypass plug is
 # C-AGD156-SFT.
 #
-# The manual says the BiSS C clock is 1 MHz. Akribis wrote on 2026-11-20 that it
-# is 2 MHz. Ask which one is right before you rely on it.
+# BiSS C clock: the manual says 1 MHz. Akribis wrote on 2026-12-03 that the
+# drive now uses 2 MHz, to read more bits at 16 kHz, and that it cannot be set.
+#
+# Answers from Akribis on 2026-12-03:
+# - Temperature input: puts 3.3 V on the sensor and reads about 1000 to 1460
+#   ohm. A PTC chain (DIN 44082) in thermostat mode may trip too early; Akribis
+#   cannot say if it works. Akribis says PT1000 is only on the AGD155, but this
+#   manual lists PT1000 for the AGD156 too: check before you rely on it.
+# - EtherCAT ESI: one ESI (XML) file for the AGD155-EC and the AGD156-EC, on the
+#   AGD155-EC page: https://agito-akribis.com/agd155-ec/
+# - Connector kit: AGD156-EC-CKS2. The STO bypass plug and the power
+#   connectors come with the drive.
 pn,description,spec,unit_mass_g,cad,datasheet,terms,revision,status,notes
 AGD156-EC-2A03,AGD156 compact servo drive with EtherCAT 3 Arms continuous,1 axis; EtherCAT + Ethernet; continuous 3 Arms; peak 9 Arms for 1.5 s; supply 1-phase 220 VAC (187 to 242 VAC); 0.95 kVA at 220 VAC; PWM 16 kHz; 1 encoder port (AqB + sin/cos + BiSS C + EnDat 2.2; BiSS C up to 32 bits); 8 isolated inputs; 4 isolated outputs; 4 differential I/O; 1 analog input 16 bit; 1 temperature input PT100 + PT1000 + thermostat; no brake output; regeneration output 3 A min 120 ohm; 2 safety inputs; size H 170 x W 40 x D 168 mm; IP20; 0 to 50 C,1100,,docs/datasheets/agito-agd156-product-manual-rev1.1.pdf,private,A,active,"Akribis (2026-11-20): reads BiSS C every 61 us (16 kHz); up to 32 bits; position loop closed every 62.5 us with interpolated EtherCAT CSP commands. No brake output: a vertical axis needs another drive or an external brake circuit. More: ../../docs/drive-questions.md in stoq-private."

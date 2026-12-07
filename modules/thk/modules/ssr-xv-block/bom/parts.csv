@@ -1,0 +1,8 @@
+# SSR-XV radial type caged ball LM block: the short version of SSR-XW, same
+# cross-section. The block type (XW, XV, XTB, XSB) changes the mounting
+# envelope, so each is its own family.
+#
+# THK orders rail and blocks as one set: SSR15XV1UU+418LY is one rail of
+# 418 mm with one SSR15XV block. Figures from catalogue 515-3E, A1-114/115.
+pn,description,spec,unit_mass_g,cad,datasheet,terms,revision,status,notes
+SSR15XV1UU,SSR15XV short LM block with end seals (UU) and grease nipple PB1021B,block width 34 mm; installation height 24 mm; block length 40.3 mm with UU seals; 2 x M4 x 7 mounting threads 26 mm apart across the block; C 9.1 kN and C0 9.7 kN (radial),80,cad/parts/SSR15XV1UU.FCStd,../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,redistributable,A,active,Downloaded from CADENAS PARTcommunity as SSR15XV1UU(GK) BLOCK(1PB1021B).stp. 1 = one block on the rail; UU = end seals; normal radial clearance and normal accuracy grade (no symbol). The grease nipple PB1021B sticks out 5.5 mm past one end. The meaning of (GK) in the CADENAS file name is not in the catalogue.
