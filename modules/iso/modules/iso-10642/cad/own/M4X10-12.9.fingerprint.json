@@ -153,7 +153,9 @@
     "screw_d": 4.0,
     "screw_l": 10.0
   },
-  "saved": false,
+  "saved": true,
   "schema": 1,
-  "sources": {}
+  "sources": {
+    "M4X10-12.9.FCStd": "70b04ad0bacb410d7bfcf5650a410c330fc0440f1469a80d0d72fe408578713c"
+  }
 }
