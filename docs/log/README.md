@@ -37,3 +37,4 @@ Write entries in B2 English. Follow `.agents/rules/communication.md`.
 | 2026-12-02 | [The Leadshine EL8-EC and Inovance SV680N-INT drives and their documents are in the library](2026-12-02_leadshine-and-inovance-drives.md) | electrical engineering, purchasing, legal | 0 |
 | 2026-12-03 | [Akribis answered the open questions on the Agito drives](2026-12-03_agito-drive-answers.md) | electrical engineering, purchasing | 0 |
 | 2026-12-08 | [LAMOTION answered on the supply current of the ABS read head](2026-12-08_lamotion-read-head-supply-current.md) | electrical engineering, purchasing | 0 |
+| 2026-12-09 | [The axes and planes of every mounting frame are hidden](2026-12-09_frame-axes-hidden.md) | mechanical engineering | 0 |
