@@ -27,3 +27,15 @@ bar). Joints still attach to hidden frames.
   of an object that already exists.
 - A new frame, made by a build script or by `doqs add-interface`, still opens
   visible. Hide it before you commit the part.
+
+## Correction (2026-12-09)
+
+Hiding the frame was not enough. Each frame owns seven objects: three axes, three
+planes and a point. They stayed visible, and they still covered the parts in an
+assembly. On 2026-12-09, all 31 parts with frames showed them.
+
+Since then, the frame, its axes, planes and point, and every assembly joint are
+saved hidden. `python doqs/doqs.py hide-frames` hides them without FreeCAD, and
+CI runs `doqs check --strict-visibility`, so a pull request with a visible frame
+fails. A build no longer opens a new frame visible. See doqs
+[ADR-026](../../doqs/docs/decisions/2026-12-09_frames-and-joints-saved-hidden.md).
