@@ -1,0 +1,9 @@
+# Every feature of the Indunorm Adapter-PB1021-M5 in the drawing on page 10.
+feature,kind,outside_envelope,source,page,status,reason
+pin ø4 x 7,sized,yes,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10,modelled,Plain cylinder. Goes into the hole of the PB1021B drive-in nipple
+body ø8 x 11,sized,yes,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10,modelled,
+bore ø2 through the pin,sized,no,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10,modelled,
+internal thread M5 x 5,sized,no,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10,modelled,Drawn as the drilled hole (ø4.2 to depth L4). The thread itself is not drawn
+chamfer at the pin tip,not-drawn,no,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10 drawing,left-out,No size in the catalogue. It makes the pin shorter at the edge only
+cut-out at the shoulder,not-drawn,no,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10 drawing and photo,left-out,"The drawing and the photo show a small cut-out in the body next to the pin. It has no size in the catalogue and stays inside the body outline"
+drill point of the hole,not-drawn,no,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10 drawing,left-out,No size in the catalogue. It is inside the body

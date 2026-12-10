@@ -1,0 +1,5 @@
+# Brand-level provenance: the accessories catalogue covers several families.
+# fetch-only: Indunorm's imprint says copying its pages needs express
+# permission. Download it from the address below.
+supplier,pn,relpath,bytes,sha256,source_url,terms,retrieved_utc
+indunorm,Zubehoer-2014-DE,docs/datasheets/indunorm-zubehoer-2014-de.pdf,3950920,0248c0298016b40befda7a5817881439dd51593fc99a9499025281bbef5bb886,https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf,fetch-only,2026-12-10T00:00:00Z

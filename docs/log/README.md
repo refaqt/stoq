@@ -38,3 +38,4 @@ Write entries in B2 English. Follow `.agents/rules/communication.md`.
 | 2026-12-03 | [Akribis answered the open questions on the Agito drives](2026-12-03_agito-drive-answers.md) | electrical engineering, purchasing | 0 |
 | 2026-12-08 | [LAMOTION answered on the supply current of the ABS read head](2026-12-08_lamotion-read-head-supply-current.md) | electrical engineering, purchasing | 0 |
 | 2026-12-09 | [The axes and planes of every mounting frame are hidden](2026-12-09_frame-axes-hidden.md) | mechanical engineering | 0 |
+| 2026-12-10 | [The Indunorm adapter for the THK grease nipple hole](2026-12-10_indunorm-pb1021-adapter.md) | mechanical engineering, purchasing | 0 |

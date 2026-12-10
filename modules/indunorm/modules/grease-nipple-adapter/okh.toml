@@ -1,0 +1,26 @@
+# The family is the module. One orderable part number is a row in bom/parts.csv.
+okhv = "OKH-LOSHv1.0"
+name = "Indunorm Grease Nipple Adapters"
+repo = "https://github.com/refaqt/stoq/tree/main/modules/indunorm/modules/grease-nipple-adapter"
+version = "0.1.0"
+license = "CC-BY-SA-4.0"
+licensor = "REFAQT"
+function = "Adapters that go into the hole of a drive-in grease nipple of a linear guide block and give an internal thread for a tube fitting."
+
+[brand]
+name = "Indunorm Bewegungstechnik GmbH"
+website = "https://www.indunorm.eu"
+cad-terms = "https://www.indunorm.eu/impressum"
+redistribute = false
+
+# Interfaces this family provides. `doqs add-interface` in a machine adds
+# the matching port def; declare the family's own here.
+[[provides-interface]]
+name        = "DriveInNipple4PortInterface"
+version     = "1.0"
+description = "The pin side: a 4 mm pin that goes into the hole of a THK drive-in grease nipple PB1021B, with the shoulder of the 8 mm body on the end face of the block (Indunorm Zubehör catalogue 2014, page 10). Frame IF_block."
+
+[[provides-interface]]
+name        = "LubeM5PortInterface"
+version     = "1.0"
+description = "The outer end: an M5 internal thread, 5 mm long, on the axis of the 8 mm body, for a tube fitting such as Indunorm Schmieranschluss-M5-G or -M5-W (catalogue pages 10 to 12). Frame IF_port."

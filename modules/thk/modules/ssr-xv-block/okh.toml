@@ -19,3 +19,8 @@ redistribute = true
 name        = "GuideBlock15MountInterface"
 version     = "1.0"
 description = "The top of a size 15 block that is fastened from above: block 34 mm wide, 24 mm from the rail foot to the block top, 2 x M4 threads 26 mm apart across the block (catalogue 515-3E, A1-114). The block length is not part of it: 40.3 mm here with UU seals."
+
+[[provides-interface]]
+name        = "DriveInNipple4PortInterface"
+version     = "1.0"
+description = "The grease port on the end face: the hole of the drive-in grease nipple PB1021B, which has a plain 4 mm pin 4.5 mm long (THK sheet A24-36). For the SSR15XV the axis is N = 4.5 mm under the block top, on the centre line (catalogue 515-3E, A1-114 and A1-115). Frame IF_lube_port: on the end face, Z out of the block, X up."

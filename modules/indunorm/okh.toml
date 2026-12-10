@@ -1,0 +1,25 @@
+# A brand is the name on the part, not the supplier you buy from.
+# CC BY-SA for the record we compile; the parts are not ours.
+#
+# The parts here carry Indunorm's own article names (for example
+# Adapter-PB1021-M5). Indunorm is a German distributor of THK linear guides.
+# Whether Indunorm also makes these parts is not confirmed.
+#
+# No Indunorm file is stored in this library. The models here are our own,
+# drawn from the sizes in Indunorm's public catalogue. Indunorm's imprint says
+# that copying its pages needs its express permission, so the catalogue is
+# fetch-only. There is no [[terms-review]] yet: add one per kind of file before
+# an Indunorm file is committed. See docs/adding-components.md.
+okhv = "OKH-LOSHv1.0"
+name = "Indunorm Bewegungstechnik GmbH"
+repo = "https://github.com/refaqt/stoq/tree/main/modules/indunorm"
+version = "0.1.0"
+license = "CC-BY-SA-4.0"
+licensor = "REFAQT"
+function = "Lubrication accessories for linear guides, sold by Indunorm Bewegungstechnik GmbH under its own article names."
+
+[brand]
+name = "Indunorm Bewegungstechnik GmbH"
+website = "https://www.indunorm.eu"
+cad-terms = "https://www.indunorm.eu/impressum"
+redistribute = false

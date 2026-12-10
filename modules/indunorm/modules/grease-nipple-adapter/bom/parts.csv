@@ -1,0 +1,22 @@
+# One row per ORDERABLE PART NUMBER. This one table is the whole catalogue: it
+# replaces catalog.toml, bom.csv, sources.toml and bom/tables/ that our own
+# families carry, because in a library all four would say the same thing.
+#
+# No price and no distributor. A library is technical; what a part costs is
+# answered by a different system. See doqs/docs/decisions/2026-09-18_money-out-of-the-bom.md.
+#
+# `cad` and `datasheet` may be empty: the table is the complete catalogue and
+# the files are a cache that fills as people use parts.
+# `terms` is one of:
+#   redistributable  the brand's terms or a written permission allow sharing,
+#                    and the brand's okh.toml records a public [[terms-review]]
+#   fetch-only       the file is not committed; each person downloads it
+#   private          the file is not committed and has no public address; the
+#                    only copy is in the private library
+#   own-model        `cad` is our own model under cad/own/, drawn from the
+#                    datasheet, with a <name>.checks.csv next to it
+# `status` is eol for a part you can no longer buy. Never delete the row: an
+# existing machine is still made of it.
+pn,description,spec,unit_mass_g,cad,datasheet,terms,revision,status,notes
+Adapter-PB1021-M5,"Adapter for a drive-in grease nipple hole of 4 mm (THK PB1021B), with M5 internal thread for a tube fitting","pin 4 mm x 7 mm (goes into the nipple hole); bore 2 mm; body 8 mm x 11 mm; M5 internal thread 5 mm deep, drilled 7 mm; overall length 18 mm; for Schmieranschluss-M5-G and -M5-W (catalogue pages 11 and 12)",,cad/own/Adapter-PB1021-M5.FCStd,https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf,own-model,A,active,"Indunorm Zubehör catalogue 2014, page 10. The footnote there says it is made for the tube fittings on pages 11 and 12. Takes the place of the THK nipple PB1021B (for example on SSR15, HSR15, SR15). The pin is 7 mm long; the THK nipple pin is 4.5 mm (THK sheet A24-36). Whether the hole in the block takes the full 7 mm is not confirmed. Material, mass and pressure rating are not in the catalogue."
+Adapter-PB1021-M5-E,"Adapter for a drive-in grease nipple hole of 4 mm (THK PB1021B), with M5 internal thread, long version","pin 4 mm; bore 2 mm; body 8 mm x 11 mm; M5 internal thread 5 mm deep, drilled 7 mm; overall length 20 mm",,,https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf,fetch-only,A,active,"Indunorm Zubehör catalogue 2014, page 10. The same as Adapter-PB1021-M5 with a pin 2 mm longer. The catalogue does not say when to use it. No model yet."
