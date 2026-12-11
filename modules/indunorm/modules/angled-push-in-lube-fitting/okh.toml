@@ -1,0 +1,26 @@
+# The family is the module. One orderable part number is a row in bom/parts.csv.
+okhv = "OKH-LOSHv1.0"
+name = "Indunorm Angled Push-In Lube Fittings"
+repo = "https://github.com/refaqt/stoq/tree/main/modules/indunorm/modules/angled-push-in-lube-fitting"
+version = "0.1.0"
+license = "CC-BY-SA-4.0"
+licensor = "REFAQT"
+function = "Angled (90 degree) push-in fittings for 4 mm plastic lubrication tube, with a male thread for the lube port of a linear guide block or of an adapter."
+
+[brand]
+name = "Indunorm Bewegungstechnik GmbH"
+website = "https://www.indunorm.eu"
+cad-terms = "https://www.indunorm.eu/impressum"
+redistribute = false
+
+# Interfaces this family provides. `doqs add-interface` in a machine adds
+# the matching port def; declare the family's own here.
+[[provides-interface]]
+name        = "LubeM5PortInterface"
+version     = "1.0"
+description = "The thread side of Schmieranschluss-M5-W: an M5 male thread, 3.5 mm long, that goes into an M5 lube port (Indunorm Zubehör catalogue 2014, page 12). Frame IF_port, on the seat face at the root of the thread, Z away from the thread. The same interface as the straight Schmieranschluss-M5-G."
+
+[[provides-interface]]
+name        = "LubeTube4PortInterface"
+version     = "1.0"
+description = "The push-in side: takes a plastic tube of 4 mm outside diameter, such as Indunorm Kunststoffschlauch-4x0,75 (catalogue pages 12 and 13). Frame IF_tube, on the end face of the release collar, Z out of the fitting. On the M5-W the tube axis is at 90 degrees to the thread, 10 mm above the seat face."

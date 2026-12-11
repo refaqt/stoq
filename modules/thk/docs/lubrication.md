@@ -159,6 +159,14 @@ Schmieranschluss-M5-G, drawn from page 11:
 The table gives the overall length, the thread, the diameters and the hex. The lengths of the hex,
 the flange and the release collar are estimates from the drawing.
 
+**Our own model of the angled fitting.** STOQ also has our own model of the
+Schmieranschluss-M5-W, drawn from page 12:
+[`modules/indunorm/modules/angled-push-in-lube-fitting`](../../indunorm/modules/angled-push-in-lube-fitting).
+In the drawing, H (13.5 mm) runs from the thread end to the tube axis. So the tube axis is 10 mm
+above the seat face. The tube leaves at 90° to the thread. L (15.5 mm) runs from the thread axis to
+the end of the release ring. The sizes of the flange, the hex, the bend, the cone and the release
+ring are estimates from the drawing.
+
 **When the adapter is too long.** The Adapter-PB1021-M5 adds 11 mm in front of the block, and the
 fitting comes on top of that. If there is no room in front of the block, a machine can use its own
 angled part instead: a Ø4 pin in the nipple hole and an M5 hole on the side, for the straight

@@ -1,0 +1,13 @@
+# Check list for our own model of the Indunorm Schmieranschluss-M5-W. Indunorm gives
+# no CAD file for this part, so compare with a real fitting. Every row stays
+# not-confirmed until then.
+dimension,value_mm,basis,source,page,measured_by,measured_utc,method,result,checked_utc
+envelope X (hex corner to the release ring),20.12,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 table (L) plus half the hex over its corners (SW 8 x 1 / sqrt 3),,,"Extent along X of the bounding box",not-confirmed,2026-12-11T00:00:00Z
+envelope Y (release ring),9.8,estimated,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 drawing (scaled),,,"Extent along Y of the bounding box",not-confirmed,2026-12-11T00:00:00Z
+envelope Z (thread end to top of the release ring),18.4,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 table (H) plus half the release ring (estimated),,,"Extent along Z of the bounding box",not-confirmed,2026-12-11T00:00:00Z
+thread length,3.5,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 table (H1),,,"Distance from the thread end to the seat face",not-confirmed,2026-12-11T00:00:00Z
+tube axis above the thread end,13.5,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 table and drawing (H),,,"Distance from the thread end to the axis of the tube hole",not-confirmed,2026-12-11T00:00:00Z
+thread axis to tube end,15.5,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 table and drawing (L),,,"Distance from the thread axis to the end face of the release ring",not-confirmed,2026-12-11T00:00:00Z
+body diameter,8.5,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 table (D2),,,"Diameter of the round body",not-confirmed,2026-12-11T00:00:00Z
+nominal bore,2.4,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 table (Nennweite),,,"Diameter of the bore through the thread",not-confirmed,2026-12-11T00:00:00Z
+symmetry XZ,-,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 drawing,,,"Bounding box compared with its mirror image in the XZ plane",not-confirmed,2026-12-11T00:00:00Z

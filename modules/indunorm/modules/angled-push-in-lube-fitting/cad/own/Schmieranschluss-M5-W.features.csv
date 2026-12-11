@@ -1,0 +1,14 @@
+# Every feature of the Indunorm Schmieranschluss-M5-W in the drawing on page 12.
+feature,kind,outside_envelope,source,page,status,reason
+male thread M5 x 3.5,sized,yes,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12,modelled,Drawn as a plain cylinder of 5 mm. The thread itself is not drawn
+flange between hex and thread,drawn-unsized,yes,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 drawing,estimated,Diameter and length estimated from the drawing
+hex SW 8,sized,yes,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12,modelled,The length of the hex is estimated from the drawing
+bent part (elbow),drawn-unsized,yes,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 drawing,estimated,"Drawn as two cylinders and a sphere of the same diameter, estimated from the drawing"
+round body ø8.5,sized,yes,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12,modelled,Its start and length are estimated from the drawing
+cone and neck,drawn-unsized,yes,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 drawing,estimated,Diameters and lengths estimated from the drawing
+release ring,drawn-unsized,yes,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 drawing and photo,estimated,"Diameter and length estimated from the drawing. In the photo it is the blue ring. Its end face is at L from the thread axis"
+tube hole ø4,sized,no,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 drawing (dashed),modelled,"On the tube axis, H above the thread end. Depth estimated"
+bore ø2.4,sized,no,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 table (Nennweite),modelled,Drawn up the thread to the tube axis and along the tube axis to the tube hole
+sealing ring under the flange,not-drawn,no,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 photo,left-out,"The photo shows a ring at the root of the thread. No size in the catalogue"
+gripping teeth and O-ring inside,not-drawn,no,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 drawing,left-out,Inside the body. No size in the catalogue
+swivel of the body on the hex,not-drawn,no,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 photo,left-out,"Not stated in the catalogue whether the body turns on the hex after it is screwed in. Ask Indunorm"
