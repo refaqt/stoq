@@ -1,0 +1,9 @@
+# Check list for our own model of the QZ Lubricator on one end of an SSR15X block.
+# THK gives no separate drawing of the QZ. Compare with a real block with QZ when
+# one arrives. Every row stays not-confirmed until then.
+dimension,value_mm,basis,source,page,measured_by,measured_utc,method,result,checked_utc
+envelope Z (QZ length),9.5,catalogue,../../../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,A1-114 and A1-592,,,"Extent along Z of the bounding box",not-confirmed,2026-12-11T00:00:00Z
+envelope Y (QZ width),32.8,estimated,../../../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,A1-589 (photo),,,"Extent along Y of the bounding box",not-confirmed,2026-12-11T00:00:00Z
+envelope X (QZ height),18.6,estimated,../../../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,"A1-114 (M 24, H3 4.5) minus the two gaps",,,"Extent along X of the bounding box",not-confirmed,2026-12-11T00:00:00Z
+grease hole height,4.5,catalogue,../../../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,A1-114 (N),,,"Distance from the block top down to the hole axis",not-confirmed,2026-12-11T00:00:00Z
+symmetry XZ,-,catalogue,../../../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,A1-114,,,"Bounding box compared with its mirror image in the XZ plane",not-confirmed,2026-12-11T00:00:00Z

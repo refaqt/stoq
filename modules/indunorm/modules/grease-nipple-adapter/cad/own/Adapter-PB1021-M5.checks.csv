@@ -1,0 +1,13 @@
+# Check list for our own model of the Indunorm Adapter-PB1021-M5. Indunorm gives
+# no CAD file for this part, so compare with a real adapter. Every row stays
+# not-confirmed until then.
+dimension,value_mm,basis,source,page,measured_by,measured_utc,method,result,checked_utc
+envelope X (body diameter),8,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10 table (D4),,,"Extent along X of the bounding box",not-confirmed,2026-12-10T00:00:00Z
+envelope Y (body diameter),8,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10 table (D4),,,"Extent along Y of the bounding box",not-confirmed,2026-12-10T00:00:00Z
+envelope Z (overall length),18,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10 table (L2),,,"Extent along Z of the bounding box",not-confirmed,2026-12-10T00:00:00Z
+body length,11,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10 table (L3),,,"Distance from the shoulder to the outer end face",not-confirmed,2026-12-10T00:00:00Z
+pin diameter,4,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10 table (D1),,,"Diameter of the pin",not-confirmed,2026-12-10T00:00:00Z
+pin length,7,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10 table (L2 - L3),,,"Distance from the pin tip to the shoulder",not-confirmed,2026-12-10T00:00:00Z
+bore diameter,2,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10 table (D3),,,"Diameter of the bore through the pin",not-confirmed,2026-12-10T00:00:00Z
+symmetry XZ,-,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10 drawing,,,"Bounding box compared with its mirror image in the XZ plane",not-confirmed,2026-12-10T00:00:00Z
+symmetry YZ,-,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10 drawing,,,"Bounding box compared with its mirror image in the YZ plane",not-confirmed,2026-12-10T00:00:00Z

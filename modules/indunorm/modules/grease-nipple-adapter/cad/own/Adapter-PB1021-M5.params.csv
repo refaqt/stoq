@@ -1,0 +1,15 @@
+# Parameters for our own model of the Indunorm Adapter-PB1021-M5. Read on 2026-12-10.
+# Source: Indunorm "Zubehör" catalogue 2014 (German), page 10, table "Gewindeadapter
+# für Schmiernippel" and the middle drawing. The catalogue is fetch-only: see
+# ../../../../vendor-index.csv. The table gives D1 = ø4 for this adapter: here it
+# is the outside of the pin, not a thread.
+alias,value,unit,basis,source,page,measured_by,measured_utc,description
+ad_d1,4,mm,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10 table (D1),,,Outside diameter of the pin that goes into the nipple hole of the block
+ad_d2,5,mm,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10 table (D2 = M5),,,Internal thread M5 for the tube fitting. Not modelled as a thread
+ad_d3,2,mm,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10 table (D3),,,Bore through the pin
+ad_d4,8,mm,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10 table (D4),,,Outside diameter of the body
+ad_l1,5,mm,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10 table (L1) and drawing,,,Length of the M5 thread from the outer end face. Not used in the geometry: the thread is not modelled
+ad_l2,18,mm,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10 table (L2),,,Overall length from the pin tip to the outer end face
+ad_l3,11,mm,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10 table (L3),,,Length of the body from the shoulder to the outer end face
+ad_l4,7,mm,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 10 table (L4) and drawing,,,Depth of the drilled hole for the thread from the outer end face (the drawing ends L4 where the drilled hole ends)
+ad_tap_d,4.2,mm,estimated,ISO 2306,tap drill for M5 x 0.8 (6H),,,Diameter of the drilled hole under the M5 thread. The catalogue gives only M5: this is the standard tap drill size and an estimate of the real hole

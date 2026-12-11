@@ -1,0 +1,11 @@
+# Every feature of the Indunorm Schmieranschluss-M5-G in the drawing on page 11.
+feature,kind,outside_envelope,source,page,status,reason
+male thread M5 x 3.5,sized,yes,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 11,modelled,Drawn as a plain cylinder of 5 mm. The thread itself is not drawn
+flange between hex and thread,drawn-unsized,yes,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 11 drawing,estimated,Diameter and length estimated from the drawing
+hex SW 8,sized,yes,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 11,modelled,The length of the hex is estimated from the drawing
+round body ø8,sized,yes,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 11,modelled,The length is what is left of L after the other parts
+release collar,drawn-unsized,yes,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 11 drawing and photo,estimated,"Diameter and length estimated from the drawing. In the photo it is the blue ring"
+tube hole ø4,sized,no,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 11 drawing (dashed),modelled,Depth estimated
+bore ø2.4,sized,no,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 11 table (Nennweite),modelled,Drawn through the thread and up to the tube hole
+sealing ring under the flange,not-drawn,no,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 11 photo,left-out,"The photo shows a ring at the root of the thread. No size in the catalogue"
+gripping teeth and O-ring inside,not-drawn,no,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 11 drawing,left-out,Inside the body. No size in the catalogue

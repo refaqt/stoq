@@ -1,0 +1,194 @@
+{
+  "document": "Adapter_PB1021_M5",
+  "errors": [],
+  "objects": {
+    "Body": {
+      "area": 620.15,
+      "bbox": [
+        -4.0,
+        -4.0,
+        -7.0,
+        4.0,
+        4.0,
+        11.0
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        4.03981
+      ],
+      "counts": {
+        "edges": 12,
+        "faces": 8,
+        "shells": 1,
+        "solids": 1,
+        "verts": 8
+      },
+      "label": "Adapter",
+      "type": "PartDesign::Body",
+      "valid": true,
+      "volume": 509.346
+    },
+    "Bore": {
+      "area": 571.77,
+      "bbox": [
+        -4.0,
+        -4.0,
+        -7.0,
+        4.0,
+        4.0,
+        11.0
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        4.48387
+      ],
+      "counts": {
+        "edges": 9,
+        "faces": 6,
+        "shells": 1,
+        "solids": 1,
+        "verts": 6
+      },
+      "label": "Bore",
+      "type": "PartDesign::SubtractiveCylinder",
+      "valid": true,
+      "volume": 584.336
+    },
+    "Part": {
+      "area": 620.15,
+      "bbox": [
+        -4.0,
+        -4.0,
+        -7.0,
+        4.0,
+        4.0,
+        11.0
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        4.03981
+      ],
+      "counts": {
+        "edges": 12,
+        "faces": 8,
+        "shells": 1,
+        "solids": 1,
+        "verts": 8
+      },
+      "label": "Adapter_PB1021_M5",
+      "type": "App::Part",
+      "valid": true,
+      "volume": 509.346
+    },
+    "Pin": {
+      "area": 113.097,
+      "bbox": [
+        -2.0,
+        -2.0,
+        -7.0,
+        2.0,
+        2.0,
+        0.0
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        -3.5
+      ],
+      "counts": {
+        "edges": 3,
+        "faces": 3,
+        "shells": 1,
+        "solids": 1,
+        "verts": 2
+      },
+      "label": "Pin",
+      "type": "PartDesign::AdditiveCylinder",
+      "valid": true,
+      "volume": 87.9646
+    },
+    "Sleeve": {
+      "area": 464.956,
+      "bbox": [
+        -4.0,
+        -4.0,
+        -7.0,
+        4.0,
+        4.0,
+        11.0
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        4.26471
+      ],
+      "counts": {
+        "edges": 6,
+        "faces": 5,
+        "shells": 1,
+        "solids": 1,
+        "verts": 4
+      },
+      "label": "Sleeve",
+      "type": "PartDesign::AdditiveCylinder",
+      "valid": true,
+      "volume": 640.885
+    },
+    "TapHole": {
+      "area": 620.15,
+      "bbox": [
+        -4.0,
+        -4.0,
+        -7.0,
+        4.0,
+        4.0,
+        11.0
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        4.03981
+      ],
+      "counts": {
+        "edges": 12,
+        "faces": 8,
+        "shells": 1,
+        "solids": 1,
+        "verts": 8
+      },
+      "label": "TapHole",
+      "type": "PartDesign::SubtractiveCylinder",
+      "valid": true,
+      "volume": 509.346
+    }
+  },
+  "parametric": {
+    "audited": 6,
+    "objects": {}
+  },
+  "params": {
+    "ad_d1": 4.0,
+    "ad_d2": 5.0,
+    "ad_d3": 2.0,
+    "ad_d4": 8.0,
+    "ad_l1": 5.0,
+    "ad_l2": 18.0,
+    "ad_l3": 11.0,
+    "ad_l4": 7.0,
+    "ad_tap_d": 4.2
+  },
+  "saved": true,
+  "schema": 1,
+  "sources": {
+    "Adapter-PB1021-M5.FCStd": "5379ce89434f800e9735f5b6cb84f46cd9b0f6794a553a58a84ac468f9309fc9"
+  }
+}

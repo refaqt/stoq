@@ -1,0 +1,8 @@
+# Every feature of the QZ Lubricator that matters for the design around it.
+feature,kind,outside_envelope,source,page,status,reason
+length 9.5 mm,sized,yes,../../../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,A1-114 and A1-592,modelled,One QZ adds half of the QZUU length increase
+outline around the rail,drawn-unsized,yes,../../../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,A1-589 (photo),estimated,"Width, height and gaps taken from the end plate of the THK block model. Corners drawn sharp"
+rail channel,sized,yes,../../../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,A1-115 (W1 and M1),modelled,"Drawn as a plain rectangle of the rail width and height. The real seal lips are not drawn"
+grease hole through the QZ,drawn-unsized,no,../../../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,A1-114 (N and PB1021B),estimated,"On the nipple axis. THK confirmed by phone on 2026-12-11 that the port may go through the QZ. Diameter taken as the 4 mm pin"
+vent hole,not-drawn,no,../../../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,A1-637,left-out,"A1-637 says the vent hole must stay open. Its place and size are not in the catalogue"
+fibre nets and oil control plate inside,not-drawn,no,../../../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,A1-589,left-out,Inside the case. No size in the catalogue

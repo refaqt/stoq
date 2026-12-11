@@ -15,7 +15,7 @@ the page says **ask THK** or **check**.
 | Which grease? | A THK grease, for example **AFB-LF** (the factory fill) or **AFA**. Use one grease only; never mix two. |
 | Can it flow through a tube? | Yes, over short lengths. THK greases are stiff (NLGI 2–3). Keep tubes short and fill them before you connect them. |
 | What is in the block now? | Grease nipple **PB1021B**. It is a **drive-in nipple**: a smooth Ø4 mm pin pressed into a Ø4 mm hole. It has **no thread**. |
-| What goes in its place? | An **M5** tube fitting. Indunorm sells one made for PB1021B blocks: **Schmieranschluss-M5-W** (90°) or **-M5-G** (straight), for 4 mm plastic tube. How the M5 thread goes into the Ø4 hole is not confirmed: **ask THK or Indunorm**. |
+| What goes in its place? | Indunorm's **Adapter-PB1021-M5** in the nipple hole, and an **M5** tube fitting in the adapter: **Schmieranschluss-M5-W** (90°) or **-M5-G** (straight), for 4 mm plastic tube. Indunorm's catalogue marks the adapter as made for these fittings (page 10). |
 | THK fittings or general ones? | THK sells none this small. Use a lubrication fitting from another brand (Indunorm, HIWIN). |
 | Which pump? | For a few blocks: a **grease-nipple manifold** fed with a grease gun, or a small **hand-lever pump with a progressive distributor**. |
 | How does the tube connect at the pump end? | With a threaded fitting that clamps the tube: a compression fitting or a push-in fitting rated for grease. Never a tube pushed over a spout. |
@@ -77,9 +77,11 @@ f0 = 2.7 mm. THK can fit the nipple there.
 
 ![THK catalogue 515-3E, page A1-114: SSR-XV block with grease nipple PB1021B](datasheets/lubrication/a1-114-ssr15xv-grease-nipple.png)
 
-**PB1021B has no thread.** THK's drawing shows a smooth pin of Ø4 mm, 5.5 mm long, with a head of
-Ø6 mm. It is pressed into a Ø4 mm hole in the end plate (THK sheet A24-36,
-[en_a24_035.pdf](https://tech.thk.com/en/products/pdf/en_a24_035.pdf)). Indunorm, a German THK
+**PB1021B has no thread.** THK's drawing shows a smooth pin of Ø4 mm and 4.5 mm long, a collar of
+Ø7.5 mm and a head of Ø6 mm. The pin is pressed into a Ø4 mm hole in the end plate. The collar and
+the head stick out 5.5 mm from the block (THK sheet A24-36,
+[en_a24_035.pdf](https://tech.thk.com/en/products/pdf/en_a24_035.pdf); E = 5.5 mm on catalogue
+page A1-115). The nipple axis is N = 4.5 mm under the block top (pages A1-114 and A1-115). Indunorm, a German THK
 distributor, calls it a "drive-in nipple 4 mm" (Eintreibnippel 4mm).
 
 ![THK sheet A24-36: drive-in nipples PB107 (Ø3 pin) and PB1021B (Ø4 pin)](datasheets/lubrication/a24-036-drive-in-nipples.png)
@@ -90,7 +92,7 @@ Two things follow:
   ([THK grease gun](https://www.thk.com/eu/en/products/accessories_for_lubrication/lubrication_equipment/grease_gun_unit)),
   or an adapter tube for a DIN grease gun with a 4 mm mouthpiece (Indunorm "Adapterrohr" with
   "Austauschmundstück für Eintreibnippel 4mm (PB1021)", accessories catalogue page 13).
-- **A tube fitting cannot simply screw in.** See section 3.
+- **A tube fitting cannot simply screw in.** It needs an adapter: see section 3.
 
 **Not the same with a LaCS scraper.** With the laminated contact scraper LaCS fitted, the nipple
 sits on the LaCS and is type **PB107**: a Ø3 mm drive-in pin (catalogue page A1-578, and the
@@ -114,27 +116,53 @@ in German). Our SSR15XV also uses PB1021B, so the same fitting applies.
 
 | Indunorm article | Thread | Tube | Bore | Height H | Body Ø | Spanner |
 | --- | --- | --- | --- | --- | --- | --- |
+| Adapter-PB1021-M5 (page 10) | Ø4 pin → M5 internal | – | 2 mm | length 18 mm: pin 7 mm, body 11 mm | 8 mm | – |
 | Schmieranschluss-M5-W (90°) | M5 | 4 mm | 2.4 mm | 13.5 mm (thread 3.5 mm) | 8.5 mm | 8 mm |
 | Schmieranschluss-M5-G (straight) | M5 | 4 mm | 2.4 mm | length 16 mm (thread 3.5 mm) | 8 mm | 8 mm |
 | Kunststoffschlauch-4x0,75 | – | 4 × 0.75 mm | – | – | – | – |
 
-**Open point: an M5 thread in a Ø4 mm hole.** The block has a smooth Ø4 mm hole, and the fitting
-has an M5 thread. There are two ways, and the catalogue does not say which one Indunorm means:
+**An M5 fitting in a Ø4 mm hole: use the adapter.** The block has a smooth Ø4 mm hole, and the
+fitting has an M5 thread. Indunorm's answer is in its own catalogue. On page 10 the
+**Adapter-PB1021-M5** carries a star, and the footnote reads "\* Für Schmieranschluss für
+Kunststoffschlauch (S.11-12)": the adapter is made for the tube fittings on pages 11 and 12.
 
-1. **Thread the hole M5.** THK's own M5×0.8 nipples "can be used with products that use Grease
-   Nipple Model PB1021B as standard. Contact THK if desired"
-   ([THK grease nipple page](https://www.thk.com/eu/en/products/accessories_for_lubrication/accessories_for_lubrication/grease_nipple)).
-   The hole may need a tap. Chips must not enter the block.
-2. **Use an adapter.** Indunorm's "Adapter-PB1021-M5" has a Ø4 mm pin that goes into the hole like
-   the nipple, and an M5 female thread for the fitting. It is 18 mm long, so the fitting sits
-   further out (same catalogue, page 10).
+- The adapter has a Ø4 mm pin, 7 mm long, that goes into the nipple hole in the place of the
+  nipple. Its body is Ø8 mm and 11 mm long, with an M5 internal thread for the fitting.
+- So the fitting sits 11 mm out from the end face of the block. The THK nipple sticks out 5.5 mm.
+- For the smaller PB107 nipple, page 11 says the M3 fitting "must be glued in" ("muss eingeklebt
+  werden"). The catalogue says nothing like that for M5.
 
-**Ask THK or Indunorm** which one to use before you order. Do not tap the end plate yourself
-without their answer.
+A second way exists: THK's own M5×0.8 nipples "can be used with products that use Grease Nipple
+Model PB1021B as standard. Contact THK if desired"
+([THK grease nipple page](https://www.thk.com/eu/en/products/accessories_for_lubrication/accessories_for_lubrication/grease_nipple)).
+This needs an M5 thread in the end plate. Do not tap the end plate yourself without THK's answer:
+chips must not enter the block.
+
+**Not confirmed: how deep the pin goes in.** The adapter pin is 7 mm long, the THK nipple pin
+4.5 mm. Whether the hole in the SSR15XV end plate takes the full 7 mm, and how the adapter is held
+(pressed in like the nipple, or glued), is not in the catalogue. Ask Indunorm.
+
+**Our own model.** STOQ has our own model of the adapter, drawn from page 10:
+[`modules/indunorm/modules/grease-nipple-adapter`](../../indunorm/modules/grease-nipple-adapter).
+The SSR15XV block model has a frame `IF_lube_port` at the nipple hole, so the adapter can be
+joined to it. The THK block model still holds its own nipple, so in an assembly the nipple and the
+adapter overlap.
 
 **Check the space.** Indunorm warns that on small blocks the fittings stick out above the top of
-the block. The M5-W is 13.5 mm high and 8.5 mm across. The SSR15XV is 24 mm high overall. Check in
-CAD that the fitting and the tube clear the carriage plate and the end of the stroke.
+the block. The adapter is Ø8 mm, and its axis is 4.5 mm under the block top, so its top stays
+0.5 mm under the block top. The M5-W is 13.5 mm high and 8.5 mm across. Check in CAD that the adapter,
+the fitting and the tube clear the carriage plate and the end of the stroke.
+
+**Our own model of the straight fitting.** STOQ also has our own model of the
+Schmieranschluss-M5-G, drawn from page 11:
+[`modules/indunorm/modules/push-in-lube-fitting`](../../indunorm/modules/push-in-lube-fitting).
+The table gives the overall length, the thread, the diameters and the hex. The lengths of the hex,
+the flange and the release collar are estimates from the drawing.
+
+**When the adapter is too long.** The Adapter-PB1021-M5 adds 11 mm in front of the block, and the
+fitting comes on top of that. If there is no room in front of the block, a machine can use its own
+angled part instead: a Ø4 pin in the nipple hole and an M5 hole on the side, for the straight
+M5-G. That part is designed in the machine, not here, because STOQ holds only bought parts.
 
 **Where to buy.** Indunorm's shop was down for maintenance on 2026-12-02. Order through Indunorm
 Bewegungstechnik ([indunorm.eu](https://www.indunorm.eu/produkte/thk-linearfuehrungen)) with the
@@ -142,7 +170,7 @@ article names above.
 
 ### Other brands with M5 fittings for 4 mm tube
 
-These fit only once the hole has an M5 thread (see above):
+These screw into the Adapter-PB1021-M5, or into an M5 thread from THK (see above):
 
 | Part | Thread → tube | Made for | Link |
 | --- | --- | --- | --- |
@@ -197,7 +225,8 @@ body, not against the tube.
  manifold: DIN nipple ─ body ─ tube fitting progressive distributor: outlet ─ tube fitting
       │ tube 4 × 0.75 mm                          │ tube 4 × 0.75 mm
       ▼                                           ▼
- block: Indunorm Schmieranschluss-M5-W (or -M5-G) in place of the PB1021B nipple
+ block: Indunorm Adapter-PB1021-M5 in place of the PB1021B nipple,
+        with Schmieranschluss-M5-W (or -M5-G) screwed into it
 ```
 
 **Two kinds of fitting grip a tube:**
@@ -266,8 +295,8 @@ manual says about 1000 km under normal conditions. Follow THK until the real mac
 **Indunorm Schmieranschluss-M5-W**: 90°, M5, for 4 mm plastic tube, listed by Indunorm for blocks
 with nipple PB1021B (section 3). The HIWIN 20-000465 is a second choice with the same M5×0.8 thread.
 
-Both need the M5 thread question answered first (section 3). The 90° body must clear the rail, the
-end seal and the carriage plate: **check** in CAD before you order.
+Both screw into the Adapter-PB1021-M5 (section 3). The 90° body must clear the rail, the end seal
+and the carriage plate: **check** in CAD before you order.
 
 ## 8. Why seals on both ends (UU)?
 
@@ -285,6 +314,29 @@ lubrication unit. An end seal is a rubber lip at each end of the block that wipe
 If you meant the **QZ lubricator**: this is an oil-filled felt unit that THK fits on each end of the
 block. A block with QZ gets no grease nipple (catalogue page A1-114).
 
+## 9. A QZ lubricator on one end
+
+A **QZ lubricator** is a case of oil-soaked fibre. It feeds a small amount of oil to the rail
+raceway (catalogue page A1-589). It does not replace the grease: THK says to use it together with
+normal greasing (page A1-637).
+
+- **Length.** The SSR15XV is 40.3 mm long with UU (page A1-114) and 59.3 mm with QZUU, which has
+  a QZ on both ends (page A1-592). So **one QZ adds 9.5 mm**.
+- **One end only.** The symbol QZ in the part number puts a QZ on both ends. A QZ on one end only
+  is a special order: ask THK for the order code.
+- **Grease port.** THK fits no grease nipple when there is a QZ (pages A1-114 and A1-589). The
+  catalogue route is a side nipple in the end plate (pilot holes D0, page A1-115). THK said by
+  phone on 2026-12-11 that the grease port may also go straight through the QZ into the normal
+  nipple hole. Ask THK to confirm this in writing with the order.
+- **Model.** [`../modules/qz-lubricator/`](../modules/qz-lubricator/) holds our own model of one
+  QZ for the SSR15X. Its length is from the catalogue. Its outline is our estimate: the catalogue
+  has no drawing of it. It has a Ø4 hole on the nipple axis for a port through the QZ. Frame
+  `IF_block` goes on the block frame `IF_lube_port`; frame `IF_lube_port` on its outer face takes
+  the part that went into the nipple hole. That part needs a pin 9.5 mm longer.
+- **Why not a stretched THK model.** The THK block models are CC BY-ND 4.0. A block stretched by
+  9.5 mm would be an adaptation, which we may not share. So the block model stays as THK made it,
+  and the QZ is a separate part.
+
 ## Videos
 
 | Video | What it shows |
@@ -300,19 +352,22 @@ No THK video on greasing was found.
 
 ## What to ask THK or Indunorm
 
-1. To fit the Indunorm Schmieranschluss-M5-W on the SSR15XV: tap the Ø4 mm hole to M5, or use the
-   Adapter-PB1021-M5?
+1. Does the 7 mm pin of the Adapter-PB1021-M5 go fully into the nipple hole of the SSR15XV? Is it
+   pressed in like the nipple, or glued? When is the longer Adapter-PB1021-M5-E used?
 2. Is the refill of 0.25 g per block (SSR15V, Indunorm manual 2017) right for the SSR15XV?
-3. What pressure does the Schmieranschluss-M5-W hold?
+3. What pressure do the Schmieranschluss-M5-W and the Adapter-PB1021-M5 hold?
 4. May a soft grease (NLGI 0 or 00) for line systems be added to a block filled with AFB-LF?
 5. Can THK fit the port on the side (pilot hole Ø3), or fit a tube fitting at the factory?
+6. What is the order code for an SSR15XV block with a QZ on one end only? Please confirm in
+   writing that the grease port may go through the QZ, and give the hole size.
 
 THK Europe has no Belgian office. The Benelux office is in Eindhoven
 ([THK Europe locations](https://www.thk.com/eu/en/company/domestic_base/)).
 
 ## Sources
 
-- THK LM Guide general catalogue 515-3E, pages A1-14, A1-114, A1-561, A1-578, A1-633, A1-635:
+- THK LM Guide general catalogue 515-3E, pages A1-14, A1-114, A1-115, A1-561, A1-578, A1-589,
+  A1-592, A1-633, A1-635, A1-637:
   [`datasheets/thk-lm-guide-general-catalog-515-3E.pdf`](datasheets/thk-lm-guide-general-catalog-515-3E.pdf).
   The page images in [`datasheets/lubrication/`](datasheets/lubrication/) are cut from it, and from
   THK sheet A24-36.
@@ -320,5 +375,7 @@ THK Europe has no Belgian office. The Benelux office is in Eindhoven
   `https://tech.thk.com/en/products/pdf/`, read on 2026-12-02.
 - Indunorm Bewegungstechnik, "Zubehör" catalogue 2014, pages 6–13, and "Einbau- und
   Wartungsanleitung für THK-Linearführungen mit Kugelkette", 06/2017, pages 9–10. Both in German, at
-  `https://www.indunorm.eu/fileadmin/pdf/produkte/`, read on 2026-12-02. Not copied here.
+  `https://www.indunorm.eu/fileadmin/pdf/produkte/`, read on 2026-12-02. The footnote on page 10 of
+  the catalogue was read on 2026-12-10. Not copied here: the catalogue's address and checksum are
+  in [`modules/indunorm/vendor-index.csv`](../../indunorm/vendor-index.csv).
 - The other web pages are linked where they are used, read on 2026-12-02.

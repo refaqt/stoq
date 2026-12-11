@@ -1,0 +1,15 @@
+# One row per ORDERABLE PART NUMBER. This one table is the whole catalogue: it
+# replaces catalog.toml, bom.csv, sources.toml and bom/tables/ that our own
+# families carry, because in a library all four would say the same thing.
+#
+# No price and no distributor. A library is technical; what a part costs is
+# answered by a different system. See doqs/docs/decisions/2026-09-18_money-out-of-the-bom.md.
+#
+# `terms` is one of: redistributable, fetch-only, private, own-model. See the
+# other families for the meaning of each.
+#
+# THK fits the QZ to the block. The catalogue gives no order code for a single
+# QZ unit: the symbol QZ in the block number (for example SSR15XV1QZUU) puts a
+# QZ on both ends. A QZ on one end only is a special order: ask THK.
+pn,description,spec,unit_mass_g,cad,datasheet,terms,revision,status,notes
+SSR15X-QZ,"QZ Lubricator for one end of an SSR15X LM block",adds 9.5 mm to the block length; outline about 32.8 mm wide and 18.6 mm high around the rail,,cad/own/SSR15X-QZ.FCStd,../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,own-model,A,active,"SSR15X-QZ is our name, not a THK order code: the order code for one QZ on one end is not confirmed. Length from catalogue 515-3E: L = 40.3 mm with UU (A1-114) and 59.3 mm with QZUU (A1-592), so one QZ adds 9.5 mm. The outline is our estimate. THK confirmed by phone on 2026-12-11 that the grease port may go through the QZ into the block; this is not yet in writing."

@@ -1,0 +1,167 @@
+{
+  "document": "SSR15X_QZ",
+  "errors": [],
+  "objects": {
+    "Body": {
+      "area": 2208.51,
+      "bbox": [
+        -14.5,
+        -16.4,
+        0.0,
+        4.1,
+        16.4,
+        9.5
+      ],
+      "closed": true,
+      "com": [
+        -4.04739,
+        0.0,
+        4.75
+      ],
+      "counts": {
+        "edges": 27,
+        "faces": 11,
+        "shells": 1,
+        "solids": 1,
+        "verts": 18
+      },
+      "label": "QZ",
+      "type": "PartDesign::Body",
+      "valid": true,
+      "volume": 4607.63
+    },
+    "Case": {
+      "area": 2196.76,
+      "bbox": [
+        -14.5,
+        -16.4,
+        0.0,
+        4.1,
+        16.4,
+        9.5
+      ],
+      "closed": true,
+      "com": [
+        -5.2,
+        0.0,
+        4.75
+      ],
+      "counts": {
+        "edges": 12,
+        "faces": 6,
+        "shells": 1,
+        "solids": 1,
+        "verts": 8
+      },
+      "label": "Case",
+      "type": "PartDesign::AdditiveBox",
+      "valid": true,
+      "volume": 5795.76
+    },
+    "GreaseHole": {
+      "area": 2208.51,
+      "bbox": [
+        -14.5,
+        -16.4,
+        0.0,
+        4.1,
+        16.4,
+        9.5
+      ],
+      "closed": true,
+      "com": [
+        -4.04739,
+        0.0,
+        4.75
+      ],
+      "counts": {
+        "edges": 27,
+        "faces": 11,
+        "shells": 1,
+        "solids": 1,
+        "verts": 18
+      },
+      "label": "GreaseHole",
+      "type": "PartDesign::SubtractiveCylinder",
+      "valid": true,
+      "volume": 4607.63
+    },
+    "Part": {
+      "area": 2208.51,
+      "bbox": [
+        -14.5,
+        -16.4,
+        0.0,
+        4.1,
+        16.4,
+        9.5
+      ],
+      "closed": true,
+      "com": [
+        -4.04739,
+        0.0,
+        4.75
+      ],
+      "counts": {
+        "edges": 27,
+        "faces": 11,
+        "shells": 1,
+        "solids": 1,
+        "verts": 18
+      },
+      "label": "SSR15X_QZ",
+      "type": "App::Part",
+      "valid": true,
+      "volume": 4607.63
+    },
+    "RailChannel": {
+      "area": 2114.26,
+      "bbox": [
+        -14.5,
+        -16.4,
+        0.0,
+        4.1,
+        16.4,
+        9.5
+      ],
+      "closed": true,
+      "com": [
+        -3.94518,
+        0.0,
+        4.75
+      ],
+      "counts": {
+        "edges": 24,
+        "faces": 10,
+        "shells": 1,
+        "solids": 1,
+        "verts": 16
+      },
+      "label": "RailChannel",
+      "type": "PartDesign::SubtractiveBox",
+      "valid": true,
+      "volume": 4727.01
+    }
+  },
+  "parametric": {
+    "audited": 5,
+    "objects": {}
+  },
+  "params": {
+    "blk_h3": 4.5,
+    "blk_m": 24.0,
+    "nip_n": 4.5,
+    "qz_bottom_gap": 0.5,
+    "qz_hole_d": 4.0,
+    "qz_l": 9.5,
+    "qz_top_gap": 0.4,
+    "qz_w": 32.8,
+    "rail_m1": 12.5,
+    "rail_w1": 15.0
+  },
+  "saved": true,
+  "schema": 1,
+  "sources": {
+    "SSR15X-QZ.FCStd": "7b835d6f37c4f35d197c5475a0ac382e527383551c49bfa2e2e06e268b11fa6e"
+  }
+}

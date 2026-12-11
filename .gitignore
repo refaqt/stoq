@@ -38,3 +38,6 @@ modules/kollmorgen/modules/akd2g/docs/datasheets/kollmorgen-akd2g-s-installation
 
 # Inovance SV680N-INT User Guide B00: 143 MB, over the GitHub file limit. fetch-only, our copy goes in stoq-private.
 modules/inovance/modules/sv680n/docs/datasheets/inovance-sv680n-int-user-guide-b00-en.pdf
+
+# Indunorm accessories catalogue 2014: fetch-only (Indunorm's imprint asks for permission to copy).
+modules/indunorm/docs/datasheets/indunorm-zubehoer-2014-de.pdf
