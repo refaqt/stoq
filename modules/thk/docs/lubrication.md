@@ -153,6 +153,17 @@ the block. The adapter is Ø8 mm, and its axis is 4.5 mm under the block top, so
 0.5 mm under the block top. The M5-W is 13.5 mm high and 8.5 mm across. Check in CAD that the adapter,
 the fitting and the tube clear the carriage plate and the end of the stroke.
 
+**Our own model of the straight fitting.** STOQ also has our own model of the
+Schmieranschluss-M5-G, drawn from page 11:
+[`modules/indunorm/modules/push-in-lube-fitting`](../../indunorm/modules/push-in-lube-fitting).
+The table gives the overall length, the thread, the diameters and the hex. The lengths of the hex,
+the flange and the release collar are estimates from the drawing.
+
+**When the adapter is too long.** The Adapter-PB1021-M5 adds 11 mm in front of the block, and the
+fitting comes on top of that. If there is no room in front of the block, a machine can use its own
+angled part instead: a Ø4 pin in the nipple hole and an M5 hole on the side, for the straight
+M5-G. That part is designed in the machine, not here, because STOQ holds only bought parts.
+
 **Where to buy.** Indunorm's shop was down for maintenance on 2026-12-02. Order through Indunorm
 Bewegungstechnik ([indunorm.eu](https://www.indunorm.eu/produkte/thk-linearfuehrungen)) with the
 article names above.

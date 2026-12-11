@@ -1,0 +1,282 @@
+{
+  "document": "Schmieranschluss_M5_G",
+  "errors": [],
+  "objects": {
+    "Body": {
+      "area": 640.561,
+      "bbox": [
+        -4.6188,
+        -4.0,
+        -3.5,
+        4.6188,
+        4.0,
+        12.5
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        5.09171
+      ],
+      "counts": {
+        "edges": 48,
+        "faces": 24,
+        "shells": 1,
+        "solids": 1,
+        "verts": 30
+      },
+      "label": "Fitting",
+      "type": "PartDesign::Body",
+      "valid": true,
+      "volume": 565.215
+    },
+    "Bore": {
+      "area": 640.561,
+      "bbox": [
+        -4.6188,
+        -4.0,
+        -3.5,
+        4.6188,
+        4.0,
+        12.5
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        5.09171
+      ],
+      "counts": {
+        "edges": 48,
+        "faces": 24,
+        "shells": 1,
+        "solids": 1,
+        "verts": 30
+      },
+      "label": "Bore",
+      "type": "PartDesign::SubtractiveCylinder",
+      "valid": true,
+      "volume": 565.215
+    },
+    "Collar": {
+      "area": 488.759,
+      "bbox": [
+        -4.6188,
+        -4.0,
+        -3.5,
+        4.6188,
+        4.0,
+        12.5
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        5.3431
+      ],
+      "counts": {
+        "edges": 42,
+        "faces": 21,
+        "shells": 1,
+        "solids": 1,
+        "verts": 26
+      },
+      "label": "Collar",
+      "type": "PartDesign::AdditiveCylinder",
+      "valid": true,
+      "volume": 701.938
+    },
+    "Flange": {
+      "area": 153.938,
+      "bbox": [
+        -3.5,
+        -3.5,
+        -3.5,
+        3.5,
+        3.5,
+        1.0
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        -0.942308
+      ],
+      "counts": {
+        "edges": 6,
+        "faces": 5,
+        "shells": 1,
+        "solids": 1,
+        "verts": 4
+      },
+      "label": "Flange",
+      "type": "PartDesign::AdditiveCylinder",
+      "valid": true,
+      "volume": 107.207
+    },
+    "Hex": {
+      "area": 359.64,
+      "bbox": [
+        -4.6188,
+        -4.0,
+        -3.5,
+        4.6188,
+        4.0,
+        7.2
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        2.90099
+      ],
+      "counts": {
+        "edges": 24,
+        "faces": 12,
+        "shells": 1,
+        "solids": 1,
+        "verts": 16
+      },
+      "label": "Hex",
+      "type": "PartDesign::AdditivePrism",
+      "valid": true,
+      "volume": 450.846
+    },
+    "Part": {
+      "area": 640.561,
+      "bbox": [
+        -4.6188,
+        -4.0,
+        -3.5,
+        4.6188,
+        4.0,
+        12.5
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        5.09171
+      ],
+      "counts": {
+        "edges": 48,
+        "faces": 24,
+        "shells": 1,
+        "solids": 1,
+        "verts": 30
+      },
+      "label": "Schmieranschluss_M5_G",
+      "type": "App::Part",
+      "valid": true,
+      "volume": 565.215
+    },
+    "RoundBody": {
+      "area": 460.171,
+      "bbox": [
+        -4.6188,
+        -4.0,
+        -3.5,
+        4.6188,
+        4.0,
+        11.2
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        4.84373
+      ],
+      "counts": {
+        "edges": 39,
+        "faces": 19,
+        "shells": 1,
+        "solids": 1,
+        "verts": 24
+      },
+      "label": "RoundBody",
+      "type": "PartDesign::AdditiveCylinder",
+      "valid": true,
+      "volume": 651.908
+    },
+    "Thread": {
+      "area": 94.2478,
+      "bbox": [
+        -2.5,
+        -2.5,
+        -3.5,
+        2.5,
+        2.5,
+        0.0
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        -1.75
+      ],
+      "counts": {
+        "edges": 3,
+        "faces": 3,
+        "shells": 1,
+        "solids": 1,
+        "verts": 2
+      },
+      "label": "Thread",
+      "type": "PartDesign::AdditiveCylinder",
+      "valid": true,
+      "volume": 68.7223
+    },
+    "TubeHole": {
+      "area": 589.29,
+      "bbox": [
+        -4.6188,
+        -4.0,
+        -3.5,
+        4.6188,
+        4.0,
+        12.5
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        4.81539
+      ],
+      "counts": {
+        "edges": 45,
+        "faces": 23,
+        "shells": 1,
+        "solids": 1,
+        "verts": 28
+      },
+      "label": "TubeHole",
+      "type": "PartDesign::SubtractiveCylinder",
+      "valid": true,
+      "volume": 601.407
+    }
+  },
+  "parametric": {
+    "audited": 8,
+    "objects": {}
+  },
+  "params": {
+    "fit_collar_d": 7.0,
+    "fit_collar_l": 1.3,
+    "fit_d": 5.0,
+    "fit_d1": 4.0,
+    "fit_d2": 8.0,
+    "fit_dn": 2.4,
+    "fit_flange_d": 7.0,
+    "fit_flange_l": 1.0,
+    "fit_hex_l": 6.2,
+    "fit_l": 16.0,
+    "fit_l1": 3.5,
+    "fit_sw": 8.0,
+    "fit_tube_depth": 8.0
+  },
+  "saved": true,
+  "schema": 1,
+  "sources": {
+    "Schmieranschluss-M5-G.FCStd": "38a6ce42cd9daf8bb380b46ee98304e3ea4928e9424f35f51b35cb64e13cc891"
+  }
+}

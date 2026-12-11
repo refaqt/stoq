@@ -1,0 +1,25 @@
+# One row per ORDERABLE PART NUMBER. This one table is the whole catalogue: it
+# replaces catalog.toml, bom.csv, sources.toml and bom/tables/ that our own
+# families carry, because in a library all four would say the same thing.
+#
+# No price and no distributor. A library is technical; what a part costs is
+# answered by a different system. See doqs/docs/decisions/2026-09-18_money-out-of-the-bom.md.
+#
+# `cad` and `datasheet` may be empty: the table is the complete catalogue and
+# the files are a cache that fills as people use parts.
+# `terms` is one of:
+#   redistributable  the brand's terms or a written permission allow sharing,
+#                    and the brand's okh.toml records a public [[terms-review]]
+#   fetch-only       the file is not committed; each person downloads it
+#   private          the file is not committed and has no public address; the
+#                    only copy is in the private library
+#   own-model        `cad` is our own model under cad/own/, drawn from the
+#                    datasheet, with a <name>.checks.csv next to it
+# `status` is eol for a part you can no longer buy. Never delete the row: an
+# existing machine is still made of it.
+pn,description,spec,unit_mass_g,cad,datasheet,terms,revision,status,notes
+Schmieranschluss-M3-G,"Straight push-in lube fitting, M3 male thread, for 4 mm plastic tube",thread M3 x 3 mm; nominal bore 1.2 mm; tube 4 mm; body 8 mm; overall length 16 mm; hex 8 mm,,,https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf,fetch-only,A,active,"Indunorm Zubehör catalogue 2014, page 11. For the THK PB107 nipple hole the catalogue says the fitting must be glued in. No model yet."
+Schmieranschluss-M5-G,"Straight push-in lube fitting, M5 male thread, for 4 mm plastic tube",thread M5 x 3.5 mm; nominal bore 2.4 mm; tube 4 mm; body 8 mm; overall length 16 mm; hex 8 mm,,cad/own/Schmieranschluss-M5-G.FCStd,https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf,own-model,A,active,"Indunorm Zubehör catalogue 2014, page 11. The catalogue names it for blocks with the PB1021B nipple (for example HSR15, SR15), through the Adapter-PB1021-M5 on page 10. The lengths of the hex, the collar and the flange are estimates from the drawing. Material, mass and pressure rating are not in the catalogue."
+"Schmieranschluss-M6x0,75-G","Straight push-in lube fitting, M6x0.75 male thread, for 4 mm plastic tube",thread M6x0.75 x 5 mm; nominal bore 2.5 mm; tube 4 mm; body 8 mm; flange 10 mm; overall length 23 mm; hex 9 mm,,,https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf,fetch-only,A,active,"Indunorm Zubehör catalogue 2014, page 11. Takes the place of the grease nipples AM6F, BM6F, KR46. No model yet."
+Schmieranschluss-M6x1-G,"Straight push-in lube fitting, M6x1 male thread, for 4 mm plastic tube",thread M6x1 x 5 mm; nominal bore 2.5 mm; tube 4 mm; body 8 mm; flange 9 mm; overall length 23 mm; hexagon socket 2.5 mm,,,https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf,fetch-only,A,active,"Indunorm Zubehör catalogue 2014, page 11. No model yet."
+Schmieranschluss-PT1/8-G,"Straight push-in lube fitting, R1/8 male thread, for 4 mm plastic tube",thread R1/8 x 8 mm; nominal bore 3 mm; tube 4 mm; overall length 21 mm; L2 17 mm; hex 10 mm,,,https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf,fetch-only,A,active,"Indunorm Zubehör catalogue 2014, page 11. Takes the place of the grease nipples APT1/8, BPT1/8. No model yet."

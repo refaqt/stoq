@@ -1,0 +1,12 @@
+# Check list for our own model of the Indunorm Schmieranschluss-M5-G. Indunorm gives
+# no CAD file for this part, so compare with a real fitting. Every row stays
+# not-confirmed until then.
+dimension,value_mm,basis,source,page,measured_by,measured_utc,method,result,checked_utc
+envelope X (hex across corners),9.24,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 11 table (SW 8 x 2 / sqrt 3),,,"Extent along X of the bounding box",not-confirmed,2026-12-11T00:00:00Z
+envelope Y (hex across flats),8,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 11 table (SW),,,"Extent along Y of the bounding box",not-confirmed,2026-12-11T00:00:00Z
+envelope Z (overall length),16,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 11 table (L),,,"Extent along Z of the bounding box",not-confirmed,2026-12-11T00:00:00Z
+thread length,3.5,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 11 table (L1),,,"Distance from the thread end to the seat face",not-confirmed,2026-12-11T00:00:00Z
+body diameter,8,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 11 table (D2),,,"Diameter of the round body",not-confirmed,2026-12-11T00:00:00Z
+nominal bore,2.4,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 11 table (Nennweite),,,"Diameter of the bore through the thread",not-confirmed,2026-12-11T00:00:00Z
+symmetry XZ,-,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 11 drawing,,,"Bounding box compared with its mirror image in the XZ plane",not-confirmed,2026-12-11T00:00:00Z
+symmetry YZ,-,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 11 drawing,,,"Bounding box compared with its mirror image in the YZ plane",not-confirmed,2026-12-11T00:00:00Z
