@@ -314,6 +314,29 @@ lubrication unit. An end seal is a rubber lip at each end of the block that wipe
 If you meant the **QZ lubricator**: this is an oil-filled felt unit that THK fits on each end of the
 block. A block with QZ gets no grease nipple (catalogue page A1-114).
 
+## 9. A QZ lubricator on one end
+
+A **QZ lubricator** is a case of oil-soaked fibre. It feeds a small amount of oil to the rail
+raceway (catalogue page A1-589). It does not replace the grease: THK says to use it together with
+normal greasing (page A1-637).
+
+- **Length.** The SSR15XV is 40.3 mm long with UU (page A1-114) and 59.3 mm with QZUU, which has
+  a QZ on both ends (page A1-592). So **one QZ adds 9.5 mm**.
+- **One end only.** The symbol QZ in the part number puts a QZ on both ends. A QZ on one end only
+  is a special order: ask THK for the order code.
+- **Grease port.** THK fits no grease nipple when there is a QZ (pages A1-114 and A1-589). The
+  catalogue route is a side nipple in the end plate (pilot holes D0, page A1-115). THK said by
+  phone on 2026-12-11 that the grease port may also go straight through the QZ into the normal
+  nipple hole. Ask THK to confirm this in writing with the order.
+- **Model.** [`../modules/qz-lubricator/`](../modules/qz-lubricator/) holds our own model of one
+  QZ for the SSR15X. Its length is from the catalogue. Its outline is our estimate: the catalogue
+  has no drawing of it. It has a Ø4 hole on the nipple axis for a port through the QZ. Frame
+  `IF_block` goes on the block frame `IF_lube_port`; frame `IF_lube_port` on its outer face takes
+  the part that went into the nipple hole. That part needs a pin 9.5 mm longer.
+- **Why not a stretched THK model.** The THK block models are CC BY-ND 4.0. A block stretched by
+  9.5 mm would be an adaptation, which we may not share. So the block model stays as THK made it,
+  and the QZ is a separate part.
+
 ## Videos
 
 | Video | What it shows |
@@ -335,13 +358,16 @@ No THK video on greasing was found.
 3. What pressure do the Schmieranschluss-M5-W and the Adapter-PB1021-M5 hold?
 4. May a soft grease (NLGI 0 or 00) for line systems be added to a block filled with AFB-LF?
 5. Can THK fit the port on the side (pilot hole Ø3), or fit a tube fitting at the factory?
+6. What is the order code for an SSR15XV block with a QZ on one end only? Please confirm in
+   writing that the grease port may go through the QZ, and give the hole size.
 
 THK Europe has no Belgian office. The Benelux office is in Eindhoven
 ([THK Europe locations](https://www.thk.com/eu/en/company/domestic_base/)).
 
 ## Sources
 
-- THK LM Guide general catalogue 515-3E, pages A1-14, A1-114, A1-561, A1-578, A1-633, A1-635:
+- THK LM Guide general catalogue 515-3E, pages A1-14, A1-114, A1-115, A1-561, A1-578, A1-589,
+  A1-592, A1-633, A1-635, A1-637:
   [`datasheets/thk-lm-guide-general-catalog-515-3E.pdf`](datasheets/thk-lm-guide-general-catalog-515-3E.pdf).
   The page images in [`datasheets/lubrication/`](datasheets/lubrication/) are cut from it, and from
   THK sheet A24-36.

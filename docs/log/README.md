@@ -40,3 +40,4 @@ Write entries in B2 English. Follow `.agents/rules/communication.md`.
 | 2026-12-09 | [The axes and planes of every mounting frame are hidden](2026-12-09_frame-axes-hidden.md) | mechanical engineering | 0 |
 | 2026-12-10 | [The Indunorm adapter for the THK grease nipple hole](2026-12-10_indunorm-pb1021-adapter.md) | mechanical engineering, purchasing | 0 |
 | 2026-12-11 | [The Indunorm straight push-in fitting for 4 mm lube tube](2026-12-11_indunorm-straight-push-in-fitting.md) | mechanical engineering, purchasing | 0 |
+| 2026-12-11 | [A QZ lubricator on one end of the THK SSR15X block](2026-12-11_thk-qz-lubricator-one-end.md) | mechanical engineering, purchasing | 0 |

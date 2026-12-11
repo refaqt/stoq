@@ -1,0 +1,17 @@
+# Parameters for our own model of the THK QZ Lubricator on one end of an SSR15X block.
+# Read on 2026-12-11. Source: THK LM Guide general catalogue 515-3E, A1-114, A1-115 and
+# A1-592. The catalogue gives the length but no drawing of the QZ outline. The outline
+# is an estimate: as wide and as high as the end plate of the THK block model, with a
+# plain rail channel of the rail width and height. It is drawn by us, not copied from
+# the THK model.
+alias,value,unit,basis,source,page,measured_by,measured_utc,description
+qz_l,9.5,mm,catalogue,../../../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,"A1-114 (L 40.3 with UU) and A1-592 (15XV QZUU 59.3): (59.3 - 40.3) / 2",,,Length that one QZ adds to the block
+blk_m,24,mm,catalogue,../../../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,A1-114 (M),,,Height from the rail foot to the block top
+blk_h3,4.5,mm,catalogue,../../../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,A1-114 (H3),,,Height from the rail foot to the block underside
+nip_n,4.5,mm,catalogue,../../../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,A1-114 (N),,,Depth of the grease nipple axis under the block top
+rail_w1,15,mm,catalogue,../../../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,A1-115 (W1),,,Width of the rail: the width of the rail channel
+rail_m1,12.5,mm,catalogue,../../../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,A1-115 (M1),,,Height of the rail: the top of the rail channel
+qz_w,32.8,mm,estimated,../../../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,A1-589 (photo); end plate width of the THK model,,,Width of the QZ. Not in the catalogue. Taken as the width of the end plate
+qz_top_gap,0.4,mm,estimated,../../../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,A1-589 (photo); end plate top of the THK model,,,Gap from the top of the QZ down from the block top. Not in the catalogue
+qz_bottom_gap,0.5,mm,estimated,../../../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,A1-589 (photo); end plate bottom of the THK model,,,Gap from the block underside up to the bottom of the QZ. Not in the catalogue
+qz_hole_d,4,mm,estimated,../../../../docs/datasheets/thk-lm-guide-general-catalog-515-3E.pdf,A1-114 (PB1021B),,,Diameter of the grease hole through the QZ. Taken as the 4 mm pin of PB1021B. Not confirmed by THK

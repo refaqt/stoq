@@ -1,0 +1,27 @@
+# The family is the module. One orderable part number is a row in bom/parts.csv.
+okhv = "OKH-LOSHv1.0"
+name = "THK QZ Lubricator"
+repo = "https://github.com/refaqt/stoq/tree/main/modules/thk/modules/qz-lubricator"
+version = "0.1.0"
+license = "CC-BY-SA-4.0"
+licensor = "REFAQT"
+function = "Oil store fitted to the end of an LM block. It feeds a small, steady amount of oil to the rail raceway, beside the normal grease (catalogue 515-3E, A1-589 and A1-637)."
+
+[brand]
+name = "THK CO., LTD."
+website = "https://www.thk.com"
+cad-terms = "https://www.cadenas.de/terms-of-use-3d-cad-models"
+redistribute = true
+
+# The model in this family is our own. It is not built from a THK or CADENAS
+# file. The THK block models are CC BY-ND 4.0, so a block stretched by the QZ
+# length would be an adaptation that we may not share.
+[[provides-interface]]
+name        = "DriveInNipple4PortInterface"
+version     = "1.0"
+description = "The grease port passed through the QZ: a 4 mm hole on the nipple axis of the block, on the outer face of the QZ. THK confirmed by phone on 2026-12-11 that the grease port may go straight through the QZ into the block. Frame IF_lube_port: on the outer face, Z out of the block, X up."
+
+[[provides-interface]]
+name        = "QzBlockEndMountInterface"
+version     = "1.0"
+description = "The face that sits against the end of the LM block. Frame IF_block: on the nipple axis of the block, on that face, Z out of the block, X up. It mates the block frame IF_lube_port of thk/ssr-xv-block."
