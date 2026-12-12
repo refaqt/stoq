@@ -1,0 +1,457 @@
+{
+  "document": "Schmieranschluss_M5_W",
+  "errors": [],
+  "objects": {
+    "Body": {
+      "area": 1177.71,
+      "bbox": [
+        -4.6188,
+        -4.9,
+        -3.5,
+        15.5,
+        4.9,
+        14.9
+      ],
+      "closed": true,
+      "com": [
+        4.80645,
+        0.0,
+        7.17471
+      ],
+      "counts": {
+        "edges": 62,
+        "faces": 29,
+        "shells": 1,
+        "solids": 1,
+        "verts": 39
+      },
+      "label": "Fitting",
+      "type": "PartDesign::Body",
+      "valid": true,
+      "volume": 980.879
+    },
+    "BoreOut": {
+      "area": 1177.71,
+      "bbox": [
+        -4.6188,
+        -4.9,
+        -3.5,
+        15.5,
+        4.9,
+        14.9
+      ],
+      "closed": true,
+      "com": [
+        4.80645,
+        0.0,
+        7.17471
+      ],
+      "counts": {
+        "edges": 62,
+        "faces": 29,
+        "shells": 1,
+        "solids": 1,
+        "verts": 39
+      },
+      "label": "BoreOut",
+      "type": "PartDesign::SubtractiveCylinder",
+      "valid": true,
+      "volume": 980.879
+    },
+    "BoreUp": {
+      "area": 1157.84,
+      "bbox": [
+        -4.6188,
+        -4.9,
+        -3.5,
+        15.5,
+        4.9,
+        14.9
+      ],
+      "closed": true,
+      "com": [
+        4.76538,
+        0.0,
+        7.2207
+      ],
+      "counts": {
+        "edges": 56,
+        "faces": 27,
+        "shells": 1,
+        "solids": 1,
+        "verts": 36
+      },
+      "label": "BoreUp",
+      "type": "PartDesign::SubtractiveCylinder",
+      "valid": true,
+      "volume": 996.671
+    },
+    "Collar": {
+      "area": 911.538,
+      "bbox": [
+        -4.6188,
+        -4.9,
+        -3.5,
+        15.5,
+        4.9,
+        14.9
+      ],
+      "closed": true,
+      "com": [
+        5.12247,
+        0.0,
+        7.35307
+      ],
+      "counts": {
+        "edges": 50,
+        "faces": 23,
+        "shells": 1,
+        "solids": 1,
+        "verts": 32
+      },
+      "label": "Collar",
+      "type": "PartDesign::AdditiveCylinder",
+      "valid": true,
+      "volume": 1202.26
+    },
+    "Cone": {
+      "area": 763.585,
+      "bbox": [
+        -4.6188,
+        -4.25,
+        -3.5,
+        13.7,
+        4.25,
+        14.25
+      ],
+      "closed": true,
+      "com": [
+        4.2959,
+        0.0,
+        7.12744
+      ],
+      "counts": {
+        "edges": 44,
+        "faces": 19,
+        "shells": 1,
+        "solids": 1,
+        "verts": 28
+      },
+      "label": "Cone",
+      "type": "PartDesign::AdditiveCone",
+      "valid": true,
+      "volume": 1107.82
+    },
+    "ElbowArm": {
+      "area": 460.524,
+      "bbox": [
+        -4.6188,
+        -4.0,
+        -3.5,
+        4.6188,
+        4.0,
+        12.75
+      ],
+      "closed": true,
+      "com": [
+        0.232339,
+        0.0,
+        4.4779
+      ],
+      "counts": {
+        "edges": 34,
+        "faces": 16,
+        "shells": 1,
+        "solids": 1,
+        "verts": 22
+      },
+      "label": "ElbowArm",
+      "type": "PartDesign::AdditiveCylinder",
+      "valid": true,
+      "volume": 576.394
+    },
+    "ElbowCorner": {
+      "area": 421.659,
+      "bbox": [
+        -4.6188,
+        -4.0,
+        -3.5,
+        4.6188,
+        4.0,
+        12.75
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        3.98319
+      ],
+      "counts": {
+        "edges": 29,
+        "faces": 14,
+        "shells": 1,
+        "solids": 1,
+        "verts": 19
+      },
+      "label": "ElbowCorner",
+      "type": "PartDesign::AdditiveSphere",
+      "valid": true,
+      "volume": 530.869
+    },
+    "ElbowUp": {
+      "area": 397.9,
+      "bbox": [
+        -4.6188,
+        -4.0,
+        -3.5,
+        4.6188,
+        4.0,
+        10.0
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        3.35322
+      ],
+      "counts": {
+        "edges": 27,
+        "faces": 14,
+        "shells": 1,
+        "solids": 1,
+        "verts": 18
+      },
+      "label": "ElbowUp",
+      "type": "PartDesign::AdditiveCylinder",
+      "valid": true,
+      "volume": 487.312
+    },
+    "Flange": {
+      "area": 162.185,
+      "bbox": [
+        -3.75,
+        -3.75,
+        -3.5,
+        3.75,
+        3.75,
+        0.8
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        -1.01981
+      ],
+      "counts": {
+        "edges": 6,
+        "faces": 5,
+        "shells": 1,
+        "solids": 1,
+        "verts": 4
+      },
+      "label": "Flange",
+      "type": "PartDesign::AdditiveCylinder",
+      "valid": true,
+      "volume": 104.065
+    },
+    "Hex": {
+      "area": 328.785,
+      "bbox": [
+        -4.6188,
+        -4.0,
+        -3.5,
+        4.6188,
+        4.0,
+        6.0
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        2.22749
+      ],
+      "counts": {
+        "edges": 24,
+        "faces": 12,
+        "shells": 1,
+        "solids": 1,
+        "verts": 16
+      },
+      "label": "Hex",
+      "type": "PartDesign::AdditivePrism",
+      "valid": true,
+      "volume": 392.279
+    },
+    "Neck": {
+      "area": 777.408,
+      "bbox": [
+        -4.6188,
+        -4.25,
+        -3.5,
+        14.5,
+        4.25,
+        14.25
+      ],
+      "closed": true,
+      "com": [
+        4.46127,
+        0.0,
+        7.17589
+      ],
+      "counts": {
+        "edges": 47,
+        "faces": 21,
+        "shells": 1,
+        "solids": 1,
+        "verts": 30
+      },
+      "label": "Neck",
+      "type": "PartDesign::AdditiveCylinder",
+      "valid": true,
+      "volume": 1126.83
+    },
+    "Part": {
+      "area": 1177.71,
+      "bbox": [
+        -4.6188,
+        -4.9,
+        -3.5,
+        15.5,
+        4.9,
+        14.9
+      ],
+      "closed": true,
+      "com": [
+        4.80645,
+        0.0,
+        7.17471
+      ],
+      "counts": {
+        "edges": 62,
+        "faces": 29,
+        "shells": 1,
+        "solids": 1,
+        "verts": 39
+      },
+      "label": "Schmieranschluss_M5_W",
+      "type": "App::Part",
+      "valid": true,
+      "volume": 980.879
+    },
+    "RoundBody": {
+      "area": 729.84,
+      "bbox": [
+        -4.6188,
+        -4.25,
+        -3.5,
+        11.7,
+        4.25,
+        14.25
+      ],
+      "closed": true,
+      "com": [
+        3.51688,
+        0.0,
+        6.85911
+      ],
+      "counts": {
+        "edges": 42,
+        "faces": 18,
+        "shells": 1,
+        "solids": 1,
+        "verts": 27
+      },
+      "label": "RoundBody",
+      "type": "PartDesign::AdditiveCylinder",
+      "valid": true,
+      "volume": 1013.18
+    },
+    "Thread": {
+      "area": 94.2478,
+      "bbox": [
+        -2.5,
+        -2.5,
+        -3.5,
+        2.5,
+        2.5,
+        0.0
+      ],
+      "closed": true,
+      "com": [
+        0.0,
+        0.0,
+        -1.75
+      ],
+      "counts": {
+        "edges": 3,
+        "faces": 3,
+        "shells": 1,
+        "solids": 1,
+        "verts": 2
+      },
+      "label": "Thread",
+      "type": "PartDesign::AdditiveCylinder",
+      "valid": true,
+      "volume": 68.7223
+    },
+    "TubeHole": {
+      "area": 1056.05,
+      "bbox": [
+        -4.6188,
+        -4.9,
+        -3.5,
+        15.5,
+        4.9,
+        14.9
+      ],
+      "closed": true,
+      "com": [
+        4.49024,
+        0.0,
+        6.99144
+      ],
+      "counts": {
+        "edges": 53,
+        "faces": 25,
+        "shells": 1,
+        "solids": 1,
+        "verts": 34
+      },
+      "label": "TubeHole",
+      "type": "PartDesign::SubtractiveCylinder",
+      "valid": true,
+      "volume": 1057.74
+    }
+  },
+  "parametric": {
+    "audited": 12,
+    "objects": {}
+  },
+  "params": {
+    "fit_body_x0": 4.0,
+    "fit_collar_d": 9.8,
+    "fit_collar_l": 1.0,
+    "fit_cone_d": 7.0,
+    "fit_cone_l": 2.0,
+    "fit_d": 5.0,
+    "fit_d1": 4.0,
+    "fit_d2": 8.5,
+    "fit_dn": 2.4,
+    "fit_elbow_d": 5.5,
+    "fit_flange_d": 7.5,
+    "fit_flange_l": 0.8,
+    "fit_h": 13.5,
+    "fit_h1": 3.5,
+    "fit_hex_l": 5.2,
+    "fit_l": 15.5,
+    "fit_neck_d": 5.5,
+    "fit_neck_l": 0.8,
+    "fit_sw": 8.0,
+    "fit_tube_depth": 11.5
+  },
+  "saved": true,
+  "schema": 1,
+  "sources": {
+    "Schmieranschluss-M5-W.FCStd": "c72c0f5acefbc2321acfa8cac8a18c0b542a815196402dd13373122ea6cb370b"
+  }
+}
