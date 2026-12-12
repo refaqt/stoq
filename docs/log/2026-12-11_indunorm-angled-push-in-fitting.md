@@ -17,8 +17,10 @@
 
 ## Why it matters
 
-The compact stage in AQTUATOR uses this fitting on its own lube elbow, so that the 4 mm tube can
-leave sideways inside the carriage plate.
+With this fitting, a 4 mm lube tube can leave a guide block sideways, close to the block. It was
+drawn for the compact stage in AQTUATOR. On 2026-12-12 the compact stage left all lube fittings
+out until its guide type is revised, so no machine uses this fitting now. The model stays in the
+library.
 
 ## What you need to do
 
