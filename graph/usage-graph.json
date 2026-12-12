@@ -219,7 +219,29 @@
     ],
     "used_by_builds": []
   },
+  "modules/indunorm/modules/angled-push-in-lube-fitting": {
+    "current_version": "0.1.0",
+    "trl": null,
+    "used_by": [
+      {
+        "path": "modules/indunorm",
+        "version": "0.1.0"
+      }
+    ],
+    "used_by_builds": []
+  },
   "modules/indunorm/modules/grease-nipple-adapter": {
+    "current_version": "0.1.0",
+    "trl": null,
+    "used_by": [
+      {
+        "path": "modules/indunorm",
+        "version": "0.1.0"
+      }
+    ],
+    "used_by_builds": []
+  },
+  "modules/indunorm/modules/push-in-lube-fitting": {
     "current_version": "0.1.0",
     "trl": null,
     "used_by": [
@@ -511,6 +533,17 @@
     "used_by": [
       {
         "path": ".",
+        "version": "0.1.0"
+      }
+    ],
+    "used_by_builds": []
+  },
+  "modules/thk/modules/qz-lubricator": {
+    "current_version": "0.1.0",
+    "trl": null,
+    "used_by": [
+      {
+        "path": "modules/thk",
         "version": "0.1.0"
       }
     ],

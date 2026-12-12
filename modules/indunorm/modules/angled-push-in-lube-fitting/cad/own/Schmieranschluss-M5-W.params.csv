@@ -1,0 +1,30 @@
+# Parameters for our own model of the Indunorm Schmieranschluss-M5-W. Read on 2026-12-11.
+# Source: Indunorm "Zubehör" catalogue 2014 (German), page 12, table "Schmieranschluss
+# für Kunststoffschlauch winkelig" and the drawing "Schmieranschluss-M3-W und M5-W". Read
+# from a copy of catalogue pages 6 to 13 that Niels Bosmans sent on 2026-12-11. The
+# catalogue is fetch-only: see ../../../../vendor-index.csv. The table gives the thread,
+# the heights H and H1, the length L, the diameters and the hex. In the drawing H runs
+# from the thread end to the tube axis, and L from the thread axis to the end of the
+# release ring. The other sizes are estimates scaled from the drawing (about 31.5 pixels
+# per mm at 600 dpi, from the hex corners and L).
+alias,value,unit,basis,source,page,measured_by,measured_utc,description
+fit_d,5,mm,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 table (D = M5),,,Male thread M5. Drawn as a plain cylinder of the thread diameter
+fit_h1,3.5,mm,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 table (H1),,,Length of the thread from its end to the seat face
+fit_h,13.5,mm,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 table and drawing (H),,,Height from the thread end to the tube axis
+fit_l,15.5,mm,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 table and drawing (L),,,Distance from the thread axis to the end face of the release ring
+fit_d1,4,mm,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 table (D1),,,Outside diameter of the plastic tube that the fitting takes
+fit_d2,8.5,mm,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 table and drawing (D2),,,Outside diameter of the round body round the tube
+fit_sw,8,mm,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 table (SW),,,Width across the flats of the hex
+fit_dn,2.4,mm,catalogue,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 table (Nennweite),,,Nominal bore: the smallest hole the grease flows through
+fit_flange_d,7.5,mm,estimated,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 drawing (scaled),,,Diameter of the short flange between the hex and the thread. Not in the table
+fit_flange_l,0.8,mm,estimated,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 drawing (scaled),,,Length of the flange. Not in the table
+fit_hex_l,5.2,mm,estimated,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 drawing (scaled),,,Length of the hex. Not in the table
+fit_elbow_d,5.5,mm,estimated,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 drawing (scaled),,,Diameter of the bent part between the hex and the round body. Not in the table
+fit_body_x0,4,mm,estimated,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 drawing (scaled),,,Distance from the thread axis to the start of the round body. Not in the table
+fit_cone_l,2,mm,estimated,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 drawing (scaled),,,Length of the cone between the round body and the release ring. Not in the table
+fit_cone_d,7,mm,estimated,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 drawing (scaled),,,Diameter of the small end of the cone. Not in the table
+fit_neck_l,0.8,mm,estimated,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 drawing (scaled),,,Length of the neck between the cone and the release ring. Not in the table
+fit_neck_d,5.5,mm,estimated,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 drawing (scaled),,,Diameter of the neck. Not in the table
+fit_collar_d,9.8,mm,estimated,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 drawing (scaled),,,Diameter of the release ring at the tube end. Larger than D2 in the drawing. Not in the table
+fit_collar_l,1,mm,estimated,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 drawing (scaled),,,Length of the release ring. Not in the table
+fit_tube_depth,11.5,mm,estimated,"https://www.indunorm.eu/fileadmin/pdf/produkte/kataloge_indunorm_de/Zubehoer_2014_DE.pdf",p. 12 drawing (dashed lines),,,Depth of the tube hole from the end of the release ring. Not in the table
