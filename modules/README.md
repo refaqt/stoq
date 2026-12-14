@@ -13,6 +13,7 @@ checks expect. The full specification is
 | [`maxwell/`](maxwell/) | `mk2-mover`, `mk2-stator`, `wjm-forcer` | Iron core linear motors |
 | [`lamotion/`](lamotion/) | `abs-readhead`, `alz-scale`, `rus-et-clamp` | Absolute optical linear encoder: read head, steel tape scale and end clamps |
 | [`nsk/`](nsk/) | `miniature-flanged-metric` | Miniature ball bearings with a flange, metric. Our own models, drawn from the NSK table |
+| [`nbk/`](nbk/) | `slec-b` | Clamping screws with an eccentric head and a guide. Our own model, drawn from the NBK catalogue table |
 | [`iso/`](iso/) | `iso-8734`, `iso-2338`, `iso-7092`, `iso-10642` | Standard parts: hardened and unhardened dowel pins, small plain washers and countersunk screws. Our own models, drawn from the sizes of the standard |
 | [`generic/`](generic/) | `ndfeb-magnet-tape` | Parts sold without a brand name, named by their specification: neodymium magnet tape and the pieces we cut from it. Our own models. See [ADR-006](../docs/decisions/2026-11-05_generic-brand.md) |
 

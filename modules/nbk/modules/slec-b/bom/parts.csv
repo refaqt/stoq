@@ -1,0 +1,24 @@
+# One row per ORDERABLE PART NUMBER. This one table is the whole catalogue: it
+# replaces catalog.toml, bom.csv, sources.toml and bom/tables/ that our own
+# families carry, because in a library all four would say the same thing.
+#
+# No price and no distributor. A library is technical; what a part costs is
+# answered by a different system. See doqs/docs/decisions/2026-09-18_money-out-of-the-bom.md.
+#
+# `terms` is one of: redistributable, fetch-only, private, own-model. See the
+# other families for the meaning of each. Only M4 has our own model; NBK offers
+# CAD files of the other sizes on its website (not stored here: fetch-only).
+#
+# Source of every value: NBK catalogue page 696, "SLEC-B Clamping Screws with
+# Eccentric Head with Guide" (https://www.nbk1560.com/products/specialscrew/nedzicom/positioning/SLEC-B/),
+# read on 2026-12-14. SCM435 with a black oxide (ferrosoferric oxide) coating,
+# strength class 10.9, hexalobular socket. The SLEC-*-B-EL parts are the same
+# with electroless nickel plating. Spec: M, D1, L1, L2, d (g7), L3, e, socket
+# No., t min; then the mounting hole: E (from the screw axis to the part), bore
+# B (H8), adjustment range.
+pn,description,spec,unit_mass_g,cad,datasheet,terms,revision,status,notes
+SLEC-M3-B,"Clamping screw with eccentric head with guide, M3, black oxide",M3; D1 6.8; L1 2.5; L2 6; d 3.35 g7; L3 4; e 0.4; socket 10; t min 1; E 3.1 +0.3/0; B 3.35 H8; adjustment -0.1 / 0.7,0.82,,,fetch-only,A,active,"Wrench NBK SKX-10. Mounting values from the installation table on page 696."
+SLEC-M4-B,"Clamping screw with eccentric head with guide, M4, black oxide",M4; D1 7; L1 3; L2 7; d 4.5 g7; L3 5; e 0.4; socket 15; t min 1.2; E 3.15 +0.3/0; B 4.5 H8; adjustment -0.05 / 0.75,1.9,cad/own/SLEC-M4-B.FCStd,,own-model,A,active,"Wrench NBK SKX-15. Used as the seal strip preload bolt of the aqtuator compact stage."
+SLEC-M5-B,"Clamping screw with eccentric head with guide, M5, black oxide",M5; D1 8.5; L1 4; L2 10; d 5.5 g7; L3 6; e 0.4; socket 20; t min 1.5; E 3.9 +0.3/0; B 5.5 H8; adjustment -0.05 / 0.75,3.3,,,fetch-only,A,active,"Wrench NBK SKX-20."
+SLEC-M6-B,"Clamping screw with eccentric head with guide, M6, black oxide",M6; D1 10; L1 4; L2 12; d 6.5 g7; L3 8; e 0.5; socket 25; t min 2; E 4.65 +0.3/0; B 6.5 H8; adjustment -0.15 / 0.85,6,,,fetch-only,A,active,"Wrench NBK SKX-25."
+SLEC-M8-B,"Clamping screw with eccentric head with guide, M8, black oxide",M8; D1 13; L1 5; L2 16; d 8.5 g7; L3 9; e 0.8; socket 30; t min 2.5; E 6.05 +0.5/0; B 8.5 H8; adjustment -0.35 / 1.25,14.3,,,fetch-only,A,active,"Wrench NBK SKX-30."

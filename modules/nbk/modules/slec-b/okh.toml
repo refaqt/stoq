@@ -1,0 +1,24 @@
+# The family is the module. One orderable part number is a row in bom/parts.csv.
+okhv = "OKH-LOSHv1.0"
+name = "NBK SLEC-B Clamping Screws with Eccentric Head with Guide"
+repo = "https://github.com/refaqt/stoq/tree/main/modules/nbk/modules/slec-b"
+version = "0.1.0"
+license = "CC-BY-SA-4.0"
+licensor = "REFAQT"
+function = "Screw with a round head that sits off the screw axis by e, and a ground guide under the head. Turning the screw moves the side of the head by up to 2 e and pushes a part sideways; the guide takes that load (NBK catalogue, page 696)."
+
+[brand]
+name = "NABEYA BI-TECH KAISHA (NBK)"
+website = "https://www.nbk1560.com"
+# The terms page for NBK downloads was not found: the site refused automated
+# reads on 2026-12-14. So the company site is the only address to record. No NBK
+# file is stored here, so no file depends on those terms.
+cad-terms = "https://www.nbk1560.com"
+redistribute = false
+
+# The model in this family is our own, drawn from the dimension table on the
+# NBK catalogue page 696. No NBK CAD file was opened or used.
+[[provides-interface]]
+name        = "EccentricScrewMountInterface"
+version     = "1.0"
+description = "The hole the screw sits in: a bore of the guide diameter d, tolerance H8, at least L3 deep, then the metric thread M. NBK gives the distance E from the screw axis to the part it pushes (page 696). Frame IF_head_bottom: on the screw axis, in the plane of the head underside, Z out of the head, X towards the side of the largest offset of the head (the eccentric mark)."

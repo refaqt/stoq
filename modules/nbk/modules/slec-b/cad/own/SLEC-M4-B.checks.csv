@@ -1,0 +1,14 @@
+# Check list for our own model of the NBK SLEC-M4-B. NBK publishes a CAD file, but it was
+# not opened (route C). Compare with a real screw when one arrives. Every row stays
+# not-confirmed until then.
+dimension,value_mm,basis,source,page,measured_by,measured_utc,method,result,checked_utc
+head diameter D1,7,catalogue,NBK catalogue page 696 (SLEC-B),"696, table",,,"Diameter of the head cylinder",not-confirmed,2026-12-14T00:00:00Z
+head height L1,3,catalogue,NBK catalogue page 696 (SLEC-B),"696, table",,,"Extent along Z above the frame",not-confirmed,2026-12-14T00:00:00Z
+head offset e,0.4,catalogue,NBK catalogue page 696 (SLEC-B),"696, table",,,"Distance from the screw axis to the head centre",not-confirmed,2026-12-14T00:00:00Z
+guide diameter d,4.5,catalogue,NBK catalogue page 696 (SLEC-B),"696, table",,,"Diameter of the guide cylinder",not-confirmed,2026-12-14T00:00:00Z
+guide length L3,5,catalogue,NBK catalogue page 696 (SLEC-B),"696, table",,,"Extent along Z of the guide",not-confirmed,2026-12-14T00:00:00Z
+thread length L2,7,catalogue,NBK catalogue page 696 (SLEC-B),"696, table",,,"Extent along Z of the thread",not-confirmed,2026-12-14T00:00:00Z
+envelope Z (total length),15,catalogue,NBK catalogue page 696 (SLEC-B),"696, table (L1 + L3 + L2)",,,"Extent along Z of the bounding box",not-confirmed,2026-12-14T00:00:00Z
+envelope X,7.8,catalogue,NBK catalogue page 696 (SLEC-B),"696, table (D1 + 2 e)",,,"Extent along X of the bounding box: the head, offset by e towards +X (from -3.1 to 3.9)",not-confirmed,2026-12-14T00:00:00Z
+envelope Y,7,catalogue,NBK catalogue page 696 (SLEC-B),"696, table (D1)",,,"Extent along Y of the bounding box: the head diameter",not-confirmed,2026-12-14T00:00:00Z
+symmetry XZ,-,catalogue,NBK catalogue page 696 (SLEC-B),"696, drawing",,,"Bounding box compared with its mirror image in the XZ plane: the head is offset along X only",not-confirmed,2026-12-14T00:00:00Z
