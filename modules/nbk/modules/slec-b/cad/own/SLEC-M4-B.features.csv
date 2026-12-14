@@ -1,0 +1,7 @@
+# Every feature of the SLEC-M4-B that matters for the design around it.
+feature,kind,outside_envelope,source,page,status,reason
+eccentric head,sized,yes,NBK catalogue page 696 (SLEC-B),"696, table (D1, L1, e)",modelled,"A plain cylinder, offset by e towards +X. Edges drawn sharp: the catalogue gives no chamfer"
+guide,sized,yes,NBK catalogue page 696 (SLEC-B),"696, table (d, L3)",modelled,"A plain cylinder on the screw axis"
+thread,sized,yes,NBK catalogue page 696 (SLEC-B),"696, table (M, L2)",modelled,"Drawn as a plain cylinder of the nominal diameter. No thread and no chamfer at the end"
+hexalobular socket,not-drawn,no,NBK catalogue page 696 (SLEC-B),"696, table (socket No. 15, t min 1.2)",left-out,"The page gives the socket number and its depth, not its shape sizes. ISO 10664 gives them; we do not hold the standard text"
+eccentric mark,not-drawn,no,NBK catalogue page 696 (SLEC-B),"696, drawing",left-out,"A small mark on the head top at the side of the largest offset. No size on the page. The frame X axis points to it"

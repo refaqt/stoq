@@ -483,6 +483,28 @@
     ],
     "used_by_builds": []
   },
+  "modules/nbk/modules/slec-b": {
+    "current_version": "0.1.0",
+    "trl": null,
+    "used_by": [
+      {
+        "path": "modules/nbk",
+        "version": "0.1.0"
+      }
+    ],
+    "used_by_builds": []
+  },
+  "modules/nbk": {
+    "current_version": "0.1.0",
+    "trl": null,
+    "used_by": [
+      {
+        "path": ".",
+        "version": "0.1.0"
+      }
+    ],
+    "used_by_builds": []
+  },
   "modules/nsk/modules/miniature-flanged-metric": {
     "current_version": "0.1.0",
     "trl": null,

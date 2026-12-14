@@ -1,0 +1,13 @@
+# Parameters for our own model of the NBK SLEC-M4-B clamping screw with eccentric head
+# with guide. Read on 2026-12-14 from the dimension table of the NBK catalogue, page 696
+# (https://www.nbk1560.com/products/specialscrew/nedzicom/positioning/SLEC-B/). The drawing
+# gives D1 +/-0.1 and d g7. The tolerance of e is printed small in the drawing and is not
+# confirmed. Drawn by us; no NBK CAD file was used.
+alias,value,unit,basis,source,page,measured_by,measured_utc,description
+thread_d,4,mm,catalogue,NBK catalogue page 696 (SLEC-B),"696, table (M)",,,Nominal thread diameter M4
+head_d1,7,mm,catalogue,NBK catalogue page 696 (SLEC-B),"696, table (D1)",,,Diameter of the eccentric head
+head_l1,3,mm,catalogue,NBK catalogue page 696 (SLEC-B),"696, table (L1)",,,Height of the head
+thread_l2,7,mm,catalogue,NBK catalogue page 696 (SLEC-B),"696, table (L2)",,,Length of the thread below the guide
+guide_d,4.5,mm,catalogue,NBK catalogue page 696 (SLEC-B),"696, table (d, g7)",,,Diameter of the guide under the head
+guide_l3,5,mm,catalogue,NBK catalogue page 696 (SLEC-B),"696, table (L3)",,,Length of the guide under the head
+head_e,0.4,mm,catalogue,NBK catalogue page 696 (SLEC-B),"696, table (e)",,,Offset of the head centre from the screw axis
